@@ -77,7 +77,7 @@ function header(current) {
   const cur = (p) => (current === p ? ' aria-current="page"' : '');
   return `<a class="skip-link" href="#main">Перейти до змісту</a>
 <header class="header" id="top">
-  <div class="container header__inner">
+  <div class="header__inner">
     <a class="logo" href="${u('/')}" aria-label="Symmetrica — на головну">${LOGO}</a>
     <nav class="nav" aria-label="Головне меню">
       <button class="nav__btn" type="button" data-mega aria-expanded="false" aria-controls="mega-services">Послуги ${ic('chevron')}</button>
@@ -133,6 +133,7 @@ function footer() {
       ${col('Symmetrica', [['Про центр', '/about'], ['Навчання', '/education'], ['Партнерство', '/partneram'], ['Вакансії', '/positions'], ['Політика конфіденційності', '/privacy-policy']])}
     </div>
     <div class="footer__bottom"><span>© ${new Date().getFullYear()} ${esc(SITE.legalName)}. Всі права захищено.</span><span>Symmetrica Medical Group · Symmetrica · «Акварель» · Symmetrica Tech</span></div>
+    <div class="footer__wordmark" aria-hidden="true">${LOGO}</div>
   </div>
 </footer>`;
 }
@@ -150,6 +151,7 @@ function modal() {
 function page({ path: p, title, description, image, body, jsonld, current, noindex }) {
   const html = `${head({ title, description, path: p, image, jsonld, noindex })}
 <body>
+<div class="progress" aria-hidden="true"></div>
 ${sprite()}
 ${header(current || p)}
 <main id="main">
@@ -461,7 +463,17 @@ function servicePage(svc) {
 function homePage() {
   const H = HOME;
   const tilePrice = { '/services/dental-implantation': 'від 25 700 грн', '/services/dental-crowns': 'від 16 800 грн', '/services/braces': 'від 112 750 грн', '/services/veneers': 'від 15 600 грн', '/services/dentistry-teeth': 'від 3 100 грн', '/diagnosis': 'від 7 900 грн', '/services/tooth-extraction': 'від 1 500 грн', '/services/brushing-teeth': 'від 2 350 грн', '/prices': 'від 850 грн' };
-  const tiles = H.service_tiles.map((t, i) => `<a class="tile reveal" href="${u(t.url)}" style="--d:${(i % 3) * 0.06}s">${pic(t.image, { alt: '', sizes: '(max-width: 600px) 64vw, 33vw', max: 960 })}<span class="tile__title">${esc(t.title)}</span><span class="tile__meta">${tilePrice[t.url] ? `<span class="tile__price">${tilePrice[t.url].replace(/^від /, 'від <b>').replace(/$/, '</b>')}</span>` : '<span></span>'}<span class="tile__go">${ic('arrow-ur')}</span></span></a>`).join('');
+  const tiles = H.service_tiles.map((t, i, a) => {
+    const feature = i === 0, dark = i === a.length - 1;
+    const price = tilePrice[t.url] ? `<span class="tile__price">${tilePrice[t.url].replace(/^від /, 'від <b>').replace(/$/, '</b>')}</span>` : '';
+    return `<a class="tile${feature ? ' tile--feature' : ''}${dark ? ' tile--dark' : ''} reveal" href="${u(t.url)}" style="--d:${(i % 4) * 0.05}s"><span class="tile__media">${pic(t.image, { alt: '', sizes: feature ? '(max-width: 1024px) 92vw, 640px' : '(max-width: 600px) 46vw, (max-width: 1024px) 46vw, 320px', max: feature ? 1600 : 960, eager: feature })}</span><span class="tile__body"><span><span class="tile__title">${esc(t.title)}</span>${price}</span><span class="tile__go">${ic('arrow')}</span></span></a>`;
+  }).join('');
+  const kinetic = (() => {
+    const words = H.service_tiles.map((t) => esc(t.title));
+    const mark = '<svg viewBox="0 0 698 697" aria-hidden="true"><use href="#mark"/></svg>';
+    const row = words.map((w) => `<span>${w}</span>${mark}`).join('');
+    return `<div class="kinetic" aria-hidden="true"><div class="kinetic__track">${row}${row}</div></div>`;
+  })();
 
   const pk = PAGE('paketni-propoziciyi');
   const packs = (pk.sections.find((s) => s.type === 'packages') || { items: [] }).items.slice(0, 4);
@@ -471,37 +483,38 @@ function homePage() {
   <div class="container hero__inner">
     <div>
       <h1 class="hero__title" id="hero-h"><svg class="i" viewBox="0 0 698 697" aria-hidden="true" style="width:22px;height:22px"><use href="#mark"/></svg>${esc(H.hero.h1)}</h1>
-      <p class="hero__slogan" aria-hidden="false"><span>Здоров'я зсередини.</span><span>Здоров'я зовні.</span></p>
+      <p class="hero__slogan"><span class="w" style="--i:0">Здоров'я</span> <span class="w" style="--i:1">зсередини.</span><br><span class="w grad" style="--i:2">Здоров'я</span> <span class="w grad" style="--i:3">зовні.</span></p>
       <ul class="hero__points">${H.hero.points.map((p) => `<li>${ic('check')}${esc(p)}</li>`).join('')}</ul>
       <div class="hero__cta">${btnBook('Записатися на діагностику', { service: 'Повна цифрова діагностика', src: 'hero', cls: 'btn--light btn--lg' })}<a class="btn btn--ghost btn--lg" href="tel:${SITE.phone}">${ic('phone')} ${SITE.phoneDisplay}</a></div>
       <p class="hero__note"><span class="dot"></span>Без перерв 6 днів на тиждень · Передзвонимо протягом 5 хвилин</p>
     </div>
     <div class="hero__media">
       <div class="hero__frame">${pic(H.group.images[0].src, { alt: 'Команда лікарів Symmetrica у центрі на вул. Щирецькій, 36', sizes: '(max-width: 1024px) 90vw, 560px', eager: true })}</div>
-      <a class="float-card float-card--rating" href="${SITE.google.url}" target="_blank" rel="noopener"><span class="float-card__icon" style="background:#fff;border:1px solid var(--line)">${ic('google')}</span><span><strong>${SITE.google.rating} ${stars()}</strong><small>${SITE.google.count} відгуків у Google</small></span></a>
+      <a class="float-card float-card--rating" href="${SITE.google.url}" target="_blank" rel="noopener"><span class="float-card__icon float-card__icon--g">${ic('google')}</span><span><strong>${SITE.google.rating} ${stars()}</strong><small>${SITE.google.count} відгуків у Google</small></span></a>
       <div class="float-card float-card--plan"><span class="float-card__icon">${ic('calendar')}</span><span><strong>72 год</strong><small>на детальний план лікування після діагностики</small></span></div>
     </div>
   </div>
-  <div class="hero__stats"><div class="container">
-    <div class="stat"><div class="stat__value">2013</div><div class="stat__label">працюємо з 2013 року</div></div>
-    <div class="stat"><div class="stat__value"><span data-count="63000" data-suffix="+">63 000+</span></div><div class="stat__label">пацієнтів вже отримали допомогу</div></div>
-    <div class="stat"><div class="stat__value">${SITE.google.rating}<span style="font-size:.5em;color:var(--star)"> ★</span></div><div class="stat__label">рейтинг Google, ${SITE.google.count} відгуків</div></div>
-    <div class="stat"><div class="stat__value"><span data-count="14">14</span></div><div class="stat__label">країн, звідки до нас приїжджають пацієнти</div></div>
-  </div></div>
+  <div class="container hero__bento">
+    <div class="hstat hstat--accent" style="--i:0"><div class="stat__value">2013</div><div class="stat__label">працюємо з 2013 року</div></div>
+    <div class="hstat" style="--i:1"><div class="stat__value"><span data-count="63000" data-suffix="+">63 000+</span></div><div class="stat__label">пацієнтів вже отримали допомогу</div></div>
+    <div class="hstat" style="--i:2"><div class="stat__value">${SITE.google.rating}<span style="font-size:.5em;color:var(--star)"> ★</span></div><div class="stat__label">рейтинг Google, ${SITE.google.count} відгуків</div></div>
+    <div class="hstat" style="--i:3"><div class="stat__value"><span data-count="14">14</span></div><div class="stat__label">країн, звідки до нас приїжджають пацієнти</div></div>
+  </div>
 </section>
 
 <section class="quick" aria-labelledby="quick-h"><div class="container"><div class="quick__card reveal">
-  <div><h2 id="quick-h">Запишіться на консультацію</h2><p>Залиште номер — ми зв’яжемося з вами протягом 5 хвилин та підберемо зручний час.</p></div>
+  <div class="quick__intro"><span class="quick__icon">${ic('calendar')}</span><div><h2 id="quick-h">Запишіться на консультацію</h2><p>Залиште номер — ми зв’яжемося з вами протягом 5 хвилин та підберемо зручний час.</p></div></div>
   ${leadForm({ id: 'quick', inline: true, compact: true, button: 'Записатися' })}
 </div></div></section>
 
 <section class="section" aria-labelledby="svc-h"><div class="container">
-  ${sectionHead({ eyebrow: 'Послуги', title: 'Усі стоматологічні послуги в одному центрі', lead: 'Без перерв 6 днів на тиждень: від діагностики та гігієни до імплантації і протезування.', id: 'svc-h', action: `<a class="btn btn--ghost" href="${u('/services')}">Усі послуги ${ic('arrow', 'i--arrow')}</a>` })}
+  ${sectionHead({ eyebrow: 'Послуги', title: 'Усі стоматологічні послуги <em>в одному центрі</em>', lead: 'Без перерв 6 днів на тиждень: від діагностики та гігієни до імплантації і протезування.', id: 'svc-h', action: `<a class="btn btn--ghost" href="${u('/services')}">Усі послуги ${ic('arrow', 'i--arrow')}</a>` })}
   <div class="services-grid">${tiles}</div>
 </div></section>
+${kinetic}
 
 <section class="section section--dark dark" aria-labelledby="res-h">${''}<div class="container">
-  ${sectionHead({ eyebrow: 'Діагностика', title: 'Всі необхідні дослідження в одному центрі', lead: 'Повна цифрова діагностика Dental Check-Up з 9 етапів: КТ обох щелеп, інтраоральне сканування, сканування обличчя, T-Scan, міографія, функціональні тести.', id: 'res-h', action: `<a class="btn btn--ghost" href="${u('/diagnosis')}">Про діагностику ${ic('arrow', 'i--arrow')}</a>` })}
+  ${sectionHead({ eyebrow: 'Діагностика', title: 'Всі необхідні дослідження <em>в одному центрі</em>', lead: 'Повна цифрова діагностика Dental Check-Up з 9 етапів: КТ обох щелеп, інтраоральне сканування, сканування обличчя, T-Scan, міографія, функціональні тести.', id: 'res-h', action: `<a class="btn btn--ghost" href="${u('/diagnosis')}">Про діагностику ${ic('arrow', 'i--arrow')}</a>` })}
   <div class="research">${H.research.map((r, i) => `<a class="rcard reveal" href="${u(r.url)}" style="--d:${i * 0.06}s"><div class="rcard__img">${pic(r.image, { alt: r.title, sizes: '(max-width: 560px) 100vw, (max-width: 1024px) 50vw, 25vw', max: 960 })}</div><div class="rcard__body"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></div></a>`).join('')}</div>
   <div class="cta-strip reveal"><h3>Пройдіть діагностику усієї зубощелепної системи за один візит</h3>${btnBook('Записатися на діагностику', { service: 'Повна цифрова діагностика', src: 'diag-strip', cls: 'btn--light btn--lg' })}</div>
 </div></section>
@@ -516,20 +529,20 @@ function homePage() {
     <span class="eyebrow">Про нас</span>
     <h2 class="h2 mt-s" id="grp-h">Symmetrica Medical Group</h2>
     <p class="lead mt-s">${esc(H.group.sub)}. ${esc(H.comfort.mission.split('. ').slice(1).join('. '))}</p>
-    <ul class="flist mt-m">${[['syringe', 0], ['lab', 1], ['baby', 2], ['plane', 3], ['user', 4], ['users', 5]].map(([icn, i]) => `<li><span class="card__icon">${ic(icn)}</span><p>${esc(H.group.points[i])}</p></li>`).join('')}</ul>
+    <ul class="flist flist--grid mt-m">${[['syringe', 0], ['lab', 1], ['baby', 2], ['plane', 3], ['user', 4], ['users', 5]].map(([icn, i]) => `<li><span class="card__icon">${ic(icn)}</span><p>${esc(H.group.points[i])}</p></li>`).join('')}</ul>
     <div class="actions mt-m"><a class="btn btn--ghost" href="${u('/about')}">Більше про центр ${ic('arrow', 'i--arrow')}</a></div>
   </div>
 </div></section>
 
-${doctorsCarousel(DOCTORS.filter((d) => d.photo), { title: 'Команда лікарів №1', lead: 'У провідному центрі стоматологічного відновлення Львова. Лікарі пройшли стажування за кордоном та використовують європейське обладнання.', bg: 'section--lavender' })}
+${doctorsCarousel(DOCTORS.filter((d) => d.photo), { title: 'Команда лікарів <em>№1</em>', lead: 'У провідному центрі стоматологічного відновлення Львова. Лікарі пройшли стажування за кордоном та використовують європейське обладнання.', bg: 'section--lavender' })}
 
 <section class="section" aria-labelledby="pk-h"><div class="container">
-  ${sectionHead({ eyebrow: 'Пакетні пропозиції', title: 'Усі зуби на імплантах — фіксована вартість пакета', lead: 'Протоколи All-on-4 / All-on-6 на імплантах Osstem, Cortex або Straumann. Повна цифрова діагностика, операція, протезування — в одному пакеті.', id: 'pk-h', action: `<a class="btn btn--ghost" href="${u('/paketni-propoziciyi')}">Усі пакети ${ic('arrow', 'i--arrow')}</a>` })}
+  ${sectionHead({ eyebrow: 'Пакетні пропозиції', title: 'Усі зуби на імплантах — <em>фіксована вартість</em> пакета', lead: 'Протоколи All-on-4 / All-on-6 на імплантах Osstem, Cortex або Straumann. Повна цифрова діагностика, операція, протезування — в одному пакеті.', id: 'pk-h', action: `<a class="btn btn--ghost" href="${u('/paketni-propoziciyi')}">Усі пакети ${ic('arrow', 'i--arrow')}</a>` })}
   ${packagesHtml(packs, 'All-on-4 / All-on-6')}
 </div></section>
 
 <section class="section section--mist" aria-labelledby="st-h"><div class="container">
-  ${sectionHead({ eyebrow: 'Як ми працюємо', title: 'Етапи комплексного лікування', lead: 'Детальний план лікування — за 72 години після діагностики. Ми гарантуємо, що пацієнт отримає лікування в обрані ним терміни.', id: 'st-h' })}
+  ${sectionHead({ eyebrow: 'Як ми працюємо', title: 'Етапи <em>комплексного</em> лікування', lead: 'Детальний план лікування — за 72 години після діагностики. Ми гарантуємо, що пацієнт отримає лікування в обрані ним терміни.', id: 'st-h' })}
   <div class="stages">
     <div class="acc reveal">${H.stages.map((s, i) => `<details class="acc__item"${i === 0 ? ' open' : ''}><summary><span class="acc__num">${String(i + 1).padStart(2, '0')}</span>${esc(s.title)}<span class="acc__plus" aria-hidden="true"></span></summary><div class="acc__body">${s.text.map((t) => `<p>${esc(t)}</p>`).join('')}</div></details>`).join('')}</div>
     <aside class="assure reveal" style="--d:.1s" aria-label="Гарантії">${ASSURANCES.map(([i, t]) => `<div class="assure__item">${`<span class="card__icon">${ic(i)}</span>`}<span>${t}</span></div>`).join('')}
@@ -539,7 +552,7 @@ ${doctorsCarousel(DOCTORS.filter((d) => d.photo), { title: 'Команда лі�
 </div></section>
 
 <section class="section" aria-labelledby="rv-h"><div class="container">
-  ${sectionHead({ eyebrow: 'Відгуки', title: 'Багаторічна репутація та довіра пацієнтів — для нас найвища цінність', id: 'rv-h', action: `<div class="rating-card reveal"><span class="rating-card__score">${SITE.google.rating}</span><span>${stars()}<br><span class="muted" style="font-size:.875rem">${SITE.google.count} відгуків · незалежна оцінка Google</span></span><a class="link-arrow" href="${SITE.google.url}" target="_blank" rel="noopener">Читати в Google ${ic('arrow')}</a></div>` })}
+  ${sectionHead({ eyebrow: 'Відгуки', title: 'Багаторічна репутація та довіра пацієнтів — для нас <em>найвища цінність</em>', id: 'rv-h', action: `<div class="rating-card reveal"><span class="rating-card__score">${SITE.google.rating}</span><span>${stars()}<br><span class="muted" style="font-size:.875rem">${SITE.google.count} відгуків · незалежна оцінка Google</span></span><a class="link-arrow" href="${SITE.google.url}" target="_blank" rel="noopener">Читати в Google ${ic('arrow')}</a></div>` })}
   <div class="grid grid-4 grid--m2" style="margin-bottom:28px">${H.video_reviews.map((v, i) => `<div class="reveal" style="--d:${i * 0.06}s">${videoCard({ yt: v.yt, poster: v.poster, title: v.name, sub: 'Відеовідгук пацієнта', cls: 'video--tall', sizes: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw' })}</div>`).join('')}</div>
   <div class="reviews">${H.google_reviews.map((r, i) => reviewCard({ ...r, source: 'google' }, i)).join('')}</div>
   <div class="actions mt-m center" style="justify-content:center"><a class="btn btn--ghost" href="${u('/testimonials')}">Усі відгуки ${ic('arrow', 'i--arrow')}</a></div>

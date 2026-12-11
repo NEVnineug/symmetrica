@@ -166,7 +166,7 @@ export function videoCard({ yt, poster, title, sub = '', cls = '', sizes = '(max
 }
 export const ytId = (url) => (String(url || '').match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
 
-export function leadBlock({ title = 'Запрошуємо вас на консультацію', text = 'Залиште заявку — за 10 хвилин центр стоматологічного відновлення подбає про все інше.', service = '', id = 'lead-bottom', services = [], managerPhoto } = {}) {
+export function leadBlock({ title = 'Запрошуємо вас <em>на консультацію</em>', text = 'Залиште заявку — за 10 хвилин центр стоматологічного відновлення подбає про все інше.', service = '', id = 'lead-bottom', services = [], managerPhoto } = {}) {
   return `<section class="section" id="form" aria-labelledby="${id}-t"><div class="container"><div class="lead-block dark reveal">${rings('spin-slow')}
     <div class="lead-block__content">
       <span class="eyebrow">Запис на консультацію</span>
