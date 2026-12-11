@@ -1,0 +1,3629 @@
+{
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b2862e2bcb991ba16ff30a_services-6.webp": {
+  "id": "services-6-7140f78d",
+  "w": 352,
+  "h": 260,
+  "widths": [
+   352
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b2862e8565ddb2bbe04e66_services-1.webp": {
+  "id": "services-1-50d0f9b4",
+  "w": 768,
+  "h": 568,
+  "widths": [
+   480,
+   768
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7520c4e38b0b131b065ac_feedback%20image-3.webp": {
+  "id": "feedback-image-3-60d4707f",
+  "w": 240,
+  "h": 180,
+  "widths": [
+   240
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7520cc5c203af17a43e27_feedback%20image-4.webp": {
+  "id": "feedback-image-4-b6a32067",
+  "w": 240,
+  "h": 180,
+  "widths": [
+   240
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7520dff6ba764e5f7c8f8_feedback%20image-2.webp": {
+  "id": "feedback-image-2-61158cb9",
+  "w": 240,
+  "h": 180,
+  "widths": [
+   240
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b76cba145d5b167f9c596c_research-image-4.webp": {
+  "id": "research-image-4-a0dedeaf",
+  "w": 640,
+  "h": 420,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b76cba519fa489ce0cb3e9_research-image-2.webp": {
+  "id": "research-image-2-fa8ddb7a",
+  "w": 640,
+  "h": 420,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b76cba7d575c31abae62e8_research-image-1.webp": {
+  "id": "research-image-1-7c9c5fd8",
+  "w": 640,
+  "h": 420,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b76cc2a1a2d766f74db929_research-image-3.webp": {
+  "id": "research-image-3-72a9f05b",
+  "w": 640,
+  "h": 420,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7d0e5f2aebf317147a328_awward-image-1.webp": {
+  "id": "awward-image-1-1b69ec95",
+  "w": 640,
+  "h": 860,
+  "widths": [
+   480,
+   640
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7d691b76e5f6f01875d44_awward-news-1.webp": {
+  "id": "awward-news-1-809da827",
+  "w": 320,
+  "h": 180,
+  "widths": [
+   320
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b7d6924b89c82c67bbaaa6_awward-news-3.webp": {
+  "id": "awward-news-3-028420a3",
+  "w": 320,
+  "h": 180,
+  "widths": [
+   320
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b8210c90322b578b002c75_doctor-image.webp": {
+  "id": "doctor-image-0b724542",
+  "w": 684,
+  "h": 880,
+  "widths": [
+   480,
+   684
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b9f80f2f207388cf01a3d8_poland.png": {
+  "id": "poland-e06822b5",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b9f80fa331f6649f796c2b_germany.png": {
+  "id": "germany-5f0e2117",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab639687db05e671f6fea_hungary.webp": {
+  "id": "hungary-ce33a9b5",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab639d7c6a050b9027b49_norway.png": {
+  "id": "norway-6c7ee810",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a1d24f90bbeb2dab9_usa.png": {
+  "id": "usa-a0012a40",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a2f653900315ad688_australia.png": {
+  "id": "australia-907a4362",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a333d3b51010b00dc_kazakhstan.png": {
+  "id": "kazakhstan-dcf27cbf",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a92a45507568eb8b3_portugal.png": {
+  "id": "portugal-d50aa5b3",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63aab078ed617021b7e_italy.webp": {
+  "id": "italy-726bca13",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63cca65379243933bd4_united-arab-emirates.png": {
+  "id": "united-arab-emirates-1922d116",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63f3333979ebe2d6503_france.webp": {
+  "id": "france-e5b03d0f",
+  "w": 512,
+  "h": 512,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bc04d25a53f005305ee23f_hero-image.webp": {
+  "id": "hero-image-475f7a08",
+  "w": 1456,
+  "h": 820,
+  "widths": [
+   480,
+   960,
+   1456
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bd56af5037e5c633253a5c_member-image.webp": {
+  "id": "member-image-390af3b5",
+  "w": 844,
+  "h": 876,
+  "widths": [
+   480,
+   844
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b44f457546181f0c5551_image%205.webp": {
+  "id": "image-5-0b034946",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b44fef852faf89f46ca9_image%205-1.webp": {
+  "id": "image-5-1-350e34ca",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b44ffd204fb45baca6ad_image%205-4.webp": {
+  "id": "image-5-4-326b0208",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b45023f9a2118fc580a5_image%205-5.webp": {
+  "id": "image-5-5-6bf41cf7",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b4505d8fbef43867be0b_image%205-3.webp": {
+  "id": "image-5-3-a83e53f3",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b4509e14ce5f9ec390c4_image%205-2.webp": {
+  "id": "image-5-2-ad903b4b",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b45123f9a2118fc580eb_image-orth-2.webp": {
+  "id": "image-orth-2-9d48d748",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7b45130d274d75917b35c_image-orth-1.webp": {
+  "id": "image-orth-1-8658150c",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c7e0efc82320284545e05c_action-member.webp": {
+  "id": "action-member-6679478e",
+  "w": 1012,
+  "h": 1040,
+  "widths": [
+   480,
+   960,
+   1012
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c8c38f76b6b8b794f6cdc5_why-needed-image-2.webp": {
+  "id": "why-needed-image-2-a673cbb7",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c8c38fb02e7eb54f70968b_why-needed-image-3.webp": {
+  "id": "why-needed-image-3-d5a551cc",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c8c38fe072c77d7e6151f5_why-needed-image-1.webp": {
+  "id": "why-needed-image-1-63f3f4fe",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c8c38ff9d2dfca1d0e21f5_why-needed-image-4.webp": {
+  "id": "why-needed-image-4-3d445d73",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c8c390ef0c29c770948a1f_why-needed-image-5.webp": {
+  "id": "why-needed-image-5-fc18aaf8",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c902106a9417eddf2747c4_image-gum-2.webp": {
+  "id": "image-gum-2-1a96b40f",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65c9e4102ca54db5536f86f4_image-brushing-teeth-1.webp": {
+  "id": "image-brushing-teeth-1-2a1b846b",
+  "w": 1184,
+  "h": 1000,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65e390c7f75f1332368892fe_image-implantation-7.webp": {
+  "id": "image-implantation-7-6b6023dd",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65e390c840c1d7ac69c2d40e_image-implantation-5.webp": {
+  "id": "image-implantation-5-c93c4de0",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65e390c869e2314b25992a04_image-implantation-9.webp": {
+  "id": "image-implantation-9-fb0ac2ff",
+  "w": 360,
+  "h": 240,
+  "widths": [
+   360
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65e76895b08daf5390bfc849_dent-image.webp": {
+  "id": "dent-image-d51cc521",
+  "w": 1456,
+  "h": 820,
+  "widths": [
+   480,
+   960,
+   1456
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65e78c6f4220f76514ed760b_techn.webp": {
+  "id": "techn-7e1138b5",
+  "w": 1114,
+  "h": 860,
+  "widths": [
+   480,
+   960,
+   1114
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6617defc910b470653171062_image-key-3.webp": {
+  "id": "image-key-3-03aa88f0",
+  "w": 256,
+  "h": 340,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6617defce5cd71ab1379d738_image-key-2.webp": {
+  "id": "image-key-2-99155e78",
+  "w": 256,
+  "h": 340,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6617defe9b183e3260fdeae6_image-key-11.webp": {
+  "id": "image-key-11-f8d45f75",
+  "w": 256,
+  "h": 340,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6617deff303b97f7f9f82d5f_image-key-4.webp": {
+  "id": "image-key-4-f197cc06",
+  "w": 256,
+  "h": 340,
+  "widths": [
+   256
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e77702d6c5a0c41c30d23_implants-2.webp": {
+  "id": "implants-2-bab1acda",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e799e3205b831bb0b8c4f_tab-image-1.webp": {
+  "id": "tab-image-1-2c13b459",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e799f9bdbb17518930e88_tab-image-2.webp": {
+  "id": "tab-image-2-c68901c2",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a04c2d6da173bb0a1b_tab-image-5.webp": {
+  "id": "tab-image-5-9f395ad5",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a08fbaf4fb3ecb03af_tab-image-3.webp": {
+  "id": "tab-image-3-c55b3694",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a091b09f01b0fac6c9_tab-image-6.webp": {
+  "id": "tab-image-6-1d760599",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a0c71e28ac1c4af70c_tab-image-4.webp": {
+  "id": "tab-image-4-fd57c93e",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a0e76f3eb9e2564ebc_tab-image-8.webp": {
+  "id": "tab-image-8-131bcb98",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a195b93bce3fa38e18_tab-image-9.webp": {
+  "id": "tab-image-9-10628842",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e79a29460be196212c046_tab-image-10.webp": {
+  "id": "tab-image-10-90eeb541",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e7bb49bdbb17518956ef7_bg-image.webp": {
+  "id": "bg-image-6b0251f8",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e86f917e4c762ca6060ae_tab-veneers-image-2.webp": {
+  "id": "tab-veneers-image-2-ce7a47c7",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e86fa096aaa93939d6aa6_tab-veneers-image-3.webp": {
+  "id": "tab-veneers-image-3-36ea7efd",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e86fac375a2d9549b22f1_tab-veneers-image-4.webp": {
+  "id": "tab-veneers-image-4-da38cab0",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e86faea7ecad66ded16f8_tab-veneers-image-1.webp": {
+  "id": "tab-veneers-image-1-2c970265",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/661e8722ec1454bd79881b62_tab-veneers-image.webp": {
+  "id": "tab-veneers-image-37fa35d4",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662641bd67eb0b54200d8ce3_1.webp": {
+  "id": "1-dd1e235e",
+  "w": 1366,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1366
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662641bda98e1b69372ff815_4.webp": {
+  "id": "4-64adfb45",
+  "w": 1165,
+  "h": 719,
+  "widths": [
+   480,
+   960,
+   1165
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662641bdd96d1ab3c0ce1cde_online-consult.webp": {
+  "id": "online-consult-d261ed90",
+  "w": 1344,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1344
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662641bef17c9dfffe9076b5_2.webp": {
+  "id": "2-75a5f816",
+  "w": 2000,
+  "h": 1504,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662641bff639aac3a0132529_3.webp": {
+  "id": "3-3c0a4e80",
+  "w": 2000,
+  "h": 1504,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662651c7d676b605cbf2a9e3_%D0%93%D0%BE%D1%80%D1%96%D0%BD%20%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%8F%20-%20%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%201.webp": {
+  "id": "1-16dd4b0c",
+  "w": 1100,
+  "h": 1650,
+  "widths": [
+   480,
+   960,
+   1100
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/662651c7f46c76df231ca66f_%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D0%BD%D0%B8%D0%B9%20%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%20-%20%D0%BE%D1%80%D1%82%D0%BE%D0%BF%D0%B5%D0%B4%201.webp": {
+  "id": "1-463b60a6",
+  "w": 1100,
+  "h": 1650,
+  "widths": [
+   480,
+   960,
+   1100
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66280af88fbcd26e7521e448_braces.webp": {
+  "id": "braces-ee0e8292",
+  "w": 2000,
+  "h": 1294,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66280afa81472602def58285_hero.webp": {
+  "id": "hero-6451a08d",
+  "w": 2000,
+  "h": 1331,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6628b6c516c6ec7771031ef5_%D0%B4%D0%BE-1.webp": {
+  "id": "1-076c2899",
+  "w": 2000,
+  "h": 869,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6628b6c62ae8ea4cbbfe7f6c_%D0%BF%D1%96%D1%81%D0%BB%D1%8F-1.webp": {
+  "id": "1-ee8df956",
+  "w": 2000,
+  "h": 869,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6632089146af4dde08242d81_recesion.webp": {
+  "id": "recesion-2445b7c1",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6632089218264bd79dbc0ba4_hero.webp": {
+  "id": "hero-9bb0698a",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6632089221710826f08b6b4d_paradontyt.webp": {
+  "id": "paradontyt-89289c09",
+  "w": 2000,
+  "h": 1334,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66320892756acc431ec41efa_gum.webp": {
+  "id": "gum-05debff7",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66321ded93100e5962852f9b_%D0%B4%D0%BE.webp": {
+  "id": "img-07693d4f",
+  "w": 2000,
+  "h": 1340,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66321ead14f06767de18b573_%D0%B4%D0%BE.webp": {
+  "id": "img-6b82fd71",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66321eae85720c6cd32f2378_%D0%BF%D1%96%D1%81%D0%BB%D1%8F.webp": {
+  "id": "img-a24541f1",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66321f2c09d6d58a16a642ba_%D0%B4%D0%BE.webp": {
+  "id": "img-bb6d56f2",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66321f2cce51b39cdb609a5a_%D0%BF%D1%96%D1%81%D0%BB%D1%8F.webp": {
+  "id": "img-5a03903a",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b3fa3903b2e26f88130a3_%D0%9A%D1%96%D0%BC%D0%BD%D0%B0%D1%82%D0%B0%20%D0%B2%D1%96%D0%B4%D0%BF%D0%BE%D1%87%D0%B8%D0%BD%D0%BA%D1%83.webp": {
+  "id": "img-e48264b8",
+  "w": 720,
+  "h": 1080,
+  "widths": [
+   480,
+   720
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b5a3b3daa22b24ebb4efb_%D0%BF%D0%BE%D0%B2%D0%BD%D0%B0%20%D0%B2%D1%96%D0%B4%D1%81%D1%83%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C.webp": {
+  "id": "img-268f9c7d",
+  "w": 338,
+  "h": 309,
+  "widths": [
+   338
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b5a3b8f23bf438f4857ee_%D0%BD%D0%B0%20%D0%BD%D0%B8%D0%B6%D0%BD%D1%96%D0%B9%20%D1%89%D0%B5%D0%BB%D0%B5%D0%BF%D1%96.webp": {
+  "id": "img-1756124c",
+  "w": 338,
+  "h": 309,
+  "widths": [
+   338
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b5a3c07b7587b491413cd_%D0%BC%D0%BD%D0%BE%D0%B6%D0%B8%D0%BD%D0%BD%D0%B0%20%D0%B2%D1%96%D0%B4%D1%81%D1%83%D1%82%D0%BD%D1%96%D1%81%D1%82%D1%8C.webp": {
+  "id": "img-9f21e5b7",
+  "w": 338,
+  "h": 309,
+  "widths": [
+   338
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b5a3c971a74fe7674ad0d_%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D1%96%D0%B9%20%D1%89%D0%B5%D0%BB%D0%B5%D0%BF%D1%96.webp": {
+  "id": "img-b2262a9b",
+  "w": 338,
+  "h": 309,
+  "widths": [
+   338
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b6c268edc1b5b7d38ad24_%D0%B4%D0%BE-2.webp": {
+  "id": "2-b792e275",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b6c2720c16fffe67575b9_%D0%BF%D1%96%D1%81%D0%BB%D1%8F-2.webp": {
+  "id": "2-c60c7699",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b6d29a4639b3c6788ab50_%D0%B4%D0%BE-1.webp": {
+  "id": "1-17ff9d8b",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/663b6d2eaa5cb827b09606f9_%D0%BF%D1%96%D1%81%D0%BB%D1%8F-2%20(1).webp": {
+  "id": "2-1-c350d3e1",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6805d7fc2915dd42de_%D1%96%D0%BC%D0%BF%D0%BB%D0%B0%D0%BD%D1%82%D0%B0%D1%86%D1%96%D1%8F.webp": {
+  "id": "img-aacdf908",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb690ceef6564c820ced_%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F.webp": {
+  "id": "img-f94a737d",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6915ff48667fa2f231_%D0%B5%D1%81%D1%82%D0%B5%D1%82%D0%B8%D1%87%D0%BD%D0%B0%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F.webp": {
+  "id": "img-35c46c76",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb698daa77bd61c272b0_%D0%B4%D1%96%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0.webp": {
+  "id": "img-553e8cfd",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6be7ee653f285c8152_%D0%B5%D0%BD%D0%B4%D0%BE%D0%B4%D0%BE%D0%BD%D1%82%D1%96%D1%8F.webp": {
+  "id": "img-92f98b53",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6bed5ffd3d789c1d7d_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%96%D0%B9%D0%BD%D0%B0%20%D0%B3%D1%96%D0%B3%D1%96%D1%94%D0%BD%D0%B0.webp": {
+  "id": "img-589348fc",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6bffa9f16ed93d0416_%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D1%96%D1%8F.webp": {
+  "id": "img-dc660018",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6c7835fbe0a951ce18_%D0%BE%D1%80%D1%82%D0%BE%D0%B4%D0%BE%D0%BD%D1%82%D1%96%D1%8F.webp": {
+  "id": "img-df328f20",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6659cb6cd200ad24a6a5cf15_%D1%85%D1%96%D1%80%D1%83%D1%80%D0%B3%D1%96%D1%87%D0%BD%D0%B0%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F.webp": {
+  "id": "img-4abe975f",
+  "w": 560,
+  "h": 261,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/665f3271b77d4708b4dfb81f_Are-Clear-Aligners-Worth-It-1024x577-1.webp": {
+  "id": "are-clear-aligners-worth-it-1024x577-1-1bb1def2",
+  "w": 1363,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1363
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/665f3272006da2c3df735648_How-Do-Clear-Aligner-Straighten-Teeth-1.webp": {
+  "id": "how-do-clear-aligner-straighten-teeth-1-504d8707",
+  "w": 1366,
+  "h": 711,
+  "widths": [
+   480,
+   960,
+   1366
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/665f32729b56f608c99600ab_invisalign-scaled-1-2048x1349.webp": {
+  "id": "invisalign-scaled-1-2048x1349-face6353",
+  "w": 1166,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1166
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/665f327402b6c7afe569be96_How-do-clear-aligners-straighten-teeth.gif": {
+  "id": "how-do-clear-aligners-straighten-teeth-683be0a6",
+  "w": 800,
+  "h": 600,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6672951cee92d9a2f93e9211_%D0%A4%D0%BE%D1%82%D0%BE%203.webp": {
+  "id": "3-60be74cb",
+  "w": 706,
+  "h": 768,
+  "widths": [
+   480,
+   706
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6672951d769a98f2299bc883_%D0%A4%D0%BE%D1%82%D0%BE%202.webp": {
+  "id": "2-37eb4c14",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1152
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6672951ed3a39c967017f70f_%D0%A4%D0%BE%D1%82%D0%BE%201.webp": {
+  "id": "1-6ca6f633",
+  "w": 992,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   992
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66729b3a03a38760019cdf01_tvoemisto-logo.webp": {
+  "id": "tvoemisto-logo-dd339a79",
+  "w": 157,
+  "h": 100,
+  "widths": [
+   157
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66729b3a552e26f22913156e_IT%20Club.webp": {
+  "id": "it-club-1c0f92ec",
+  "w": 1024,
+  "h": 487,
+  "widths": [
+   480,
+   960,
+   1024
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66729b3b2c9a6fef34f95ac6_Paraskeva_Long_Logo.webp": {
+  "id": "paraskeva-long-logo-b43ff9ac",
+  "w": 1473,
+  "h": 757,
+  "widths": [
+   480,
+   960,
+   1473
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/667402bc809f177ee85d0439_new_logo_skovoroda-02.webp": {
+  "id": "new-logo-skovoroda-02-3d5b7dc9",
+  "w": 1819,
+  "h": 638,
+  "widths": [
+   480,
+   960,
+   1600,
+   1819
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/667936381a4b82788b3ea719_%D0%A4%D0%BE%D1%82%D0%BE%20%D0%B1%D0%BB%D0%BE%D0%BA%203%20(%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9).webp": {
+  "id": "3-a97db7ce",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66a8ab76467f17a3739daac3_663b3f55628a063d8647a9c1_%D0%9D%D0%B0%20%D0%B1%D0%B0%D0%BD%D0%B5%D1%80_result_tiny.webp": {
+  "id": "663b3f55628a063d8647a9c1-result-tiny-51e70bd2",
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66aa4709dd83fb15d19acaa6_TRU_9800-_1_.webp": {
+  "id": "tru-9800-1-172f6373",
+  "w": 501,
+  "h": 618,
+  "widths": [
+   480,
+   501
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66aa4f225b174ee7afefa5c1_Frame-243-_1_.webp": {
+  "id": "frame-243-1-7ae301c3",
+  "w": 800,
+  "h": 487,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66aa4f72c925b2fde6745e53_Frame-244-_1_.webp": {
+  "id": "frame-244-1-d73998f2",
+  "w": 800,
+  "h": 487,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ab9e54ff8d3f811ce76b69_photo_2024-08-01_17-39-32%20(1).webp": {
+  "id": "photo-2024-08-01-17-39-32-1-2462b2de",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ad2d6e24e455fa94a2f8ee_case-8.webp": {
+  "id": "case-8-c6b4da28",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ad2d6f377c83b07ba0510a_case-9.webp": {
+  "id": "case-9-3630ed26",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ad2d6f91f16e47c93edb71_case-6.webp": {
+  "id": "case-6-3e3d76d6",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ad2d6fd0d840d5433fd2f1_case-10.webp": {
+  "id": "case-10-308950bf",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66ad2d709a9f3409d0bf879e_case-7.webp": {
+  "id": "case-7-4cfd3e1d",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66bb2b45c020bf46267ef18b_IMG_0875%20(2).webp": {
+  "id": "img-0875-2-8e70781a",
+  "w": 800,
+  "h": 536,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/66bb43c87914798a7f3a4236_TRU_4611%201%20(1).webp": {
+  "id": "tru-4611-1-1-e7097ccf",
+  "w": 499,
+  "h": 689,
+  "widths": [
+   480,
+   499
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5de86ca649082779852d_IMG_5706.webp": {
+  "id": "img-5706-1641fe58",
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5de882412e1a43eb5eba_teeth-dentistry-dental-implants.webp": {
+  "id": "teeth-dentistry-dental-implants-34646cce",
+  "w": 1366,
+  "h": 766,
+  "widths": [
+   480,
+   960,
+   1366
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5e4be84618f78e003913_tooth-with-white-tooth-it.webp": {
+  "id": "tooth-with-white-tooth-it-859f4429",
+  "w": 2000,
+  "h": 2000,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5f0627fa65dd47581586_crop-doctors-making-notes-reading-test-results.webp": {
+  "id": "crop-doctors-making-notes-reading-test-r-6ff168d4",
+  "w": 1151,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1151
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5f0680ad2605b339ceb5_front-view-doctor-with-surgical-gloves-holding-tube.webp": {
+  "id": "front-view-doctor-with-surgical-gloves-h-1aefeb77",
+  "w": 2000,
+  "h": 1993,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b5f654df848cf169579e0_IMG_5710.webp": {
+  "id": "img-5710-21d31389",
+  "w": 1152,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1152
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6b347fae9af32bc5ec58_IMG_5790.webp": {
+  "id": "img-5790-be200459",
+  "w": 1056,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6b34ecd08a1479c17182_IMG_5789.webp": {
+  "id": "img-5789-41a27071",
+  "w": 1056,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6bc94fec49a34b940cc6_IMG_5791.webp": {
+  "id": "img-5791-4603a138",
+  "w": 1056,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6bc9827998c3abfec6fe_IMG_5788.webp": {
+  "id": "img-5788-3daf766f",
+  "w": 1056,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6eba5dde138cdfca86b2_IMG_5796.webp": {
+  "id": "img-5796-3753eb53",
+  "w": 1056,
+  "h": 600,
+  "widths": [
+   480,
+   960,
+   1056
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b6ebaf9f2435c9f2e3d71_IMG_5801.webp": {
+  "id": "img-5801-e6facb06",
+  "w": 2000,
+  "h": 1136,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b7e0d603730ace76370e3_%D0%9C%D0%B0%D1%80%D1%96%D1%8F%20%D0%9B%D0%B8%D1%81%20-%20%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B5%D0%B2%D1%82%201.webp": {
+  "id": "1-776cdf3b",
+  "w": 2000,
+  "h": 2999,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b82291606c6a1938a3beb_IMG_5856.webp": {
+  "id": "img-5856-4b9292e9",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b842736ada58a35f21ea6_IMG_5863.webp": {
+  "id": "img-5863-ee8dc272",
+  "w": 1080,
+  "h": 1080,
+  "widths": [
+   480,
+   960,
+   1080
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b8427a71bc469e4632357_IMG_5869.webp": {
+  "id": "img-5869-5ca48034",
+  "w": 630,
+  "h": 495,
+  "widths": [
+   480,
+   630
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b842826e872f9c7fdce8b_IMG_5880.webp": {
+  "id": "img-5880-f86e483e",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b8428b444587bce5b5562_IMG_5870.webp": {
+  "id": "img-5870-8922cff7",
+  "w": 1080,
+  "h": 1350,
+  "widths": [
+   480,
+   960,
+   1080
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b87a211a414d4522f18f3_IMG_5888.webp": {
+  "id": "img-5888-7d092056",
+  "w": 2000,
+  "h": 1374,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b87a30fd96b48324551df_IMG_5885.webp": {
+  "id": "img-5885-19d3b98e",
+  "w": 2000,
+  "h": 1287,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b87a326e872f9c700e267_IMG_5887.webp": {
+  "id": "img-5887-702cf32c",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b87a3e4ddfad9764002f9_IMG_5886.webp": {
+  "id": "img-5886-2ea4b803",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b88ae277b03e15886b92a_IMG_5942.webp": {
+  "id": "img-5942-6131e47f",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b88ae32502896ff0f2a24_IMG_5943.webp": {
+  "id": "img-5943-39ec446e",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b88ae483f3b2cd5c93418_IMG_5944.webp": {
+  "id": "img-5944-299b1751",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b88ae61a893b5ef06153e_IMG_5877.webp": {
+  "id": "img-5877-0e3512e3",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671b8949e5ddb86f82392f53_IMG_5889%20(1).webp": {
+  "id": "img-5889-1-72c021ee",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc370a4b242fc68273ac8_IMG_5820.webp": {
+  "id": "img-5820-51821910",
+  "w": 526,
+  "h": 413,
+  "widths": [
+   480,
+   526
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc370dfef1417e622d53a_IMG_5810.webp": {
+  "id": "img-5810-f6e4bd12",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc370f04a52bc32443889_IMG_5817.webp": {
+  "id": "img-5817-f969d417",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc4260d9198b08a68e80b_IMG_5816.webp": {
+  "id": "img-5816-0d22e946",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc426420f63947b37a41a_IMG_5821.webp": {
+  "id": "img-5821-1fc915b9",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc5ff37849691a0ab98a6_IMG_5826.webp": {
+  "id": "img-5826-261f5ac0",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc5ff9576015f87ece543_IMG_5833.webp": {
+  "id": "img-5833-7698b1e1",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc65653964f4debdd8b77_IMG_5826%20(1).webp": {
+  "id": "img-5826-1-e72e62dc",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bc6565657774937a94f26_IMG_5836.webp": {
+  "id": "img-5836-91c7b378",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bcb1d37849691a0b12058_IMG_5852.webp": {
+  "id": "img-5852-a310709e",
+  "w": 1263,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1263
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671bcb1df9bef2af6bc7c1c2_IMG_5855.webp": {
+  "id": "img-5855-b3fda0ea",
+  "w": 1263,
+  "h": 768,
+  "widths": [
+   480,
+   960,
+   1263
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cbfb7733661b3b7f80383_IMG_5712%20(1).webp": {
+  "id": "img-5712-1-03fab73f",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd04c1bc5d27fd2dce743_IMG_5797.webp": {
+  "id": "img-5797-83baed5e",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd04c1bc5d27fd2dce765_IMG_4695%20(1).webp": {
+  "id": "img-4695-1-99b57aa5",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd04e235f0f9b125a4a38_IMG_5728.webp": {
+  "id": "img-5728-e8fb3939",
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd04efefd4306677f0490_IMG_5729.webp": {
+  "id": "img-5729-e2145d58",
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd24f37f15cc7f1517b20_TRUC9379%201.webp": {
+  "id": "truc9379-1-3de10fb0",
+  "w": 2000,
+  "h": 3000,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cd52c37f15cc7f1536248_TRU_4482%201.webp": {
+  "id": "tru-4482-1-8f22164a",
+  "w": 2000,
+  "h": 2472,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671ce83dfc53692acfaf3e4c_1233122.webp": {
+  "id": "1233122-70763264",
+  "w": 2000,
+  "h": 966,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671ce83e0f6b41c5c49a2c4b_IMG_5761.webp": {
+  "id": "img-5761-2672c122",
+  "w": 2000,
+  "h": 1125,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671ce83e1a180b5b9c024e8e_IMG_5776.webp": {
+  "id": "img-5776-c46d6f52",
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   480,
+   960,
+   1600,
+   1920
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671ce875fc53692acfaf5f45_IMG_1178.webp": {
+  "id": "img-1178-95bd9a8c",
+  "w": 1080,
+  "h": 1080,
+  "widths": [
+   480,
+   960,
+   1080
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf64868081783cb0e33e5_IMG_5805.webp": {
+  "id": "img-5805-d6e2c04b",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf6486ed0314dd3e41265_IMG_5804.webp": {
+  "id": "img-5804-8cf1ea0b",
+  "w": 1184,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf6ce6a1e7ea6f3565cfe_IMG_5946.webp": {
+  "id": "img-5946-f5fba6b1",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf7421567a8ca3fcdc01b_IMG_5951.webp": {
+  "id": "img-5951-4cb0f3dc",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf7421a180b5b9c0d79c6_IMG_5947.webp": {
+  "id": "img-5947-7132920d",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf79e0f6b41c5c4a5c652_IMG_5949.webp": {
+  "id": "img-5949-02c001e1",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cf79f6a1e7ea6f356d129_IMG_5953.webp": {
+  "id": "img-5953-cb57cd56",
+  "w": 876,
+  "h": 688,
+  "widths": [
+   480,
+   876
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfb786a1e7ea6f35992c3_Copy%20of%20IMG_1516.webp": {
+  "id": "copy-of-img-1516-49fcbbe7",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfc4f733661b3b7208622_IMG_5957.webp": {
+  "id": "img-5957-84a97042",
+  "w": 1162,
+  "h": 1875,
+  "widths": [
+   480,
+   960,
+   1162
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfc4fbcd086626fccd0f0_Copy%20of%20IMG_6652%20(1).webp": {
+  "id": "copy-of-img-6652-1-14e24c03",
+  "w": 810,
+  "h": 1080,
+  "widths": [
+   480,
+   810
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfd4a6ed0314dd3e9640f_IMG_5961.webp": {
+  "id": "img-5961-3b7c76fa",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfd4a7dbddf2acd25a322_IMG_5960.webp": {
+  "id": "img-5960-41a7295d",
+  "w": 1970,
+  "h": 1312,
+  "widths": [
+   480,
+   960,
+   1600,
+   1970
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfd4b26b8005010de5989_IMG_6616.webp": {
+  "id": "img-6616-c16ac59b",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/671cfd4bfefd4306679f74f4_IMG_6615.webp": {
+  "id": "img-6615-564753ea",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b1e8bf899772803dd4c7b_8e1180665795c3da9ae4e62d22e4b3065cdf1840.webp": {
+  "id": "8e1180665795c3da9ae4e62d22e4b3065cdf1840-d378281e",
+  "w": 960,
+  "h": 1280,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b1e8de1eb5caa50fecb03_77b438c34daabd9f76d3f595f2f9ae11d95b7e4f.webp": {
+  "id": "77b438c34daabd9f76d3f595f2f9ae11d95b7e4f-3cb821e0",
+  "w": 2000,
+  "h": 1332,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b33395acd11cf6d30edb5_Rectangle%201459.webp": {
+  "id": "rectangle-1459-884929d9",
+  "w": 1184,
+  "h": 960,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b333aa514f88b9ab5382d_%D1%84%D0%BE%D1%82%D0%BE.webp": {
+  "id": "img-201060de",
+  "w": 1184,
+  "h": 1198,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/68e3d9d920d6d4076357b990_maxresdefault%20(1).webp": {
+  "id": "maxresdefault-1-a2eab0d8",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/699328d156ca5392b0d53873_%D0%B3%D1%96%D0%B3%D1%96%D1%94%D0%BD%D0%B0.webp": {
+  "id": "img-65071eed",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/699328f1d0306c27f33627b0_%D0%BA%D0%BE%D0%BC%D1%84%D0%BE%D1%80%D1%82.webp": {
+  "id": "img-31e412a6",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/699329105a51adecd6bddbc9_%D0%B5%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0.webp": {
+  "id": "img-6eb11fc0",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6993294ea343a4e6aac9e20b_%D0%B7%D1%80%D1%83%D1%87%D0%BD%D1%96%D1%81%D1%82%D1%8C%20%D1%83%20%D0%BF%D0%BE%D0%B2%D1%81%D1%8F%D0%BA%D0%B4%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%20%D0%B6%D0%B8%D1%82%D1%82%D1%96.webp": {
+  "id": "img-237ed633",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932965af32c7e653fc4c9b_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B8%D0%B8%CC%86%20%D0%B4%D0%BE%D0%B3%D0%BB%D1%8F%D0%B4.webp": {
+  "id": "img-8b0c3b52",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6993297dbf6abc8d1ef320c7_%D1%82%D0%BE%D1%87%D0%BD%D0%B5%20%D0%BF%D0%BB%D0%B0%D0%BD%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F%20%D0%BB%D1%96%D0%BA%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F.webp": {
+  "id": "img-7cc764c1",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932a202bbf12ce3b87b5ab_%D0%B4%D1%96%D1%82%D1%8F%D0%BC.webp": {
+  "id": "img-b8797a7a",
+  "w": 500,
+  "h": 281,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932a46c812dd6487783068_%D0%BF%D1%96%D0%B4%D0%BB%D1%96%D1%82%D0%BA%D0%B0%D0%BC.webp": {
+  "id": "img-f544c7ef",
+  "w": 500,
+  "h": 281,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932a5a616f79fe91c99b37_%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B8%D0%BC.webp": {
+  "id": "img-34fc7b38",
+  "w": 500,
+  "h": 281,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932ea401f48514ab4490f0_%D0%B3%D1%96%D0%B3%D1%96%D1%94%D0%BD%D0%B0%20(1).webp": {
+  "id": "1-6774fd19",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69932eecfb5b6270bf710bb6_invisalign-elayneru.webp": {
+  "id": "invisalign-elayneru-3e6ae5fb",
+  "w": 728,
+  "h": 410,
+  "widths": [
+   480,
+   728
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6993305b6ba22091f2cf8064_invisalign-lviv.webp": {
+  "id": "invisalign-lviv-dc177e74",
+  "w": 728,
+  "h": 410,
+  "widths": [
+   480,
+   728
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69b91f8d2e3fb675b723db8e_pislia-eleineriv-invisalign.webp": {
+  "id": "pislia-eleineriv-invisalign-a8ae27db",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69b91f8d520be77711e798d9_do-eleineriv-invisalign.webp": {
+  "id": "do-eleineriv-invisalign-d1b2c101",
+  "w": 1280,
+  "h": 915,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69b94ef3757ba0cbfd9585c3_do-elaineriv-ortho-tricks.webp": {
+  "id": "do-elaineriv-ortho-tricks-db6f37dd",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69b94f0265fe54655ba24055_pislia-elaineriv-ortho-tricks.webp": {
+  "id": "pislia-elaineriv-ortho-tricks-dee8c773",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc040299aa48ec0dc06fd1_diahnostyka-t-scan-1.webp": {
+  "id": "diahnostyka-t-scan-1-ac52b31f",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc045d229ca64f0a8fddf4_diahnostyka-t-scan-2.webp": {
+  "id": "diahnostyka-t-scan-2-8ea7185d",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc04b0fda50b6d7aa8b952_diahnostyka-t-scan-3.webp": {
+  "id": "diahnostyka-t-scan-3-b91fc33a",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc04f325125d5b9ad5ceaa_diahnostyka-t-scan-4.webp": {
+  "id": "diahnostyka-t-scan-4-b6c4e870",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc063134af8f9f87eb24ee_aksiohrafiia-1.webp": {
+  "id": "aksiohrafiia-1-c48d1089",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc06bf5a233940ab59a79c_aksiohrafiia-2.webp": {
+  "id": "aksiohrafiia-2-44b6fa4e",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc07348281c3c5f89bf31a_aksiohrafiia-3.webp": {
+  "id": "aksiohrafiia-3-b4657de5",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc078ad1d44e1b00128916_aksiohrafiia-4.webp": {
+  "id": "aksiohrafiia-4-1cdccc47",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc09e53d4b41d0e08cec66_kt-zubiv.webp": {
+  "id": "kt-zubiv-db3e61e3",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0a2692e425156727b568_kt-zubiv-2.webp": {
+  "id": "kt-zubiv-2-3d2b3e91",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0a68de4611329c655f01_kt-zubiv-3.webp": {
+  "id": "kt-zubiv-3-23040533",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0aa80a32cf5b2b90e3b0_kt-zubiv-4.webp": {
+  "id": "kt-zubiv-4-f231a762",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0bcdc5b4a6452f641cec_miohrafiia-oblychchia.webp": {
+  "id": "miohrafiia-oblychchia-8a3b516d",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0c0b1611af77e8c00da5_miohrafiia-oblychchia-2.webp": {
+  "id": "miohrafiia-oblychchia-2-e302e77a",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0c8965a5f745c80e3cc0_miohrafiia-oblychchia-3.webp": {
+  "id": "miohrafiia-oblychchia-3-4d37dbee",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0cd4f465330c426633ea_miohrafiia-oblychchia-4.webp": {
+  "id": "miohrafiia-oblychchia-4-57556092",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0f07f660fe1cc63cdca8_stabilometriia.webp": {
+  "id": "stabilometriia-1c664d71",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc0fdb13e948ad8ff54fae_stabilometriia-2.webp": {
+  "id": "stabilometriia-2-0da8caf0",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc1039d739bdf383343a16_honiometriia-1.webp": {
+  "id": "honiometriia-1-3a8ebfc2",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69bc1098f93a46bd1b985b59_honiometriia-2.webp": {
+  "id": "honiometriia-2-e981e8b0",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69c257494ede16aee0a5d623_3d-skanuvannia-zubiv.webp": {
+  "id": "3d-skanuvannia-zubiv-5df3cb21",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69c25788d925f3ce3f4e5a5e_3d-skanuvannia-zubiv-2.webp": {
+  "id": "3d-skanuvannia-zubiv-2-52c664e0",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69c257d49bb42f5729984e88_3d-skanuvannia-zubiv-3.webp": {
+  "id": "3d-skanuvannia-zubiv-3-c8626312",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69c258181ec34c252a099204_3d-skanuvannia-zubiv-4.webp": {
+  "id": "3d-skanuvannia-zubiv-4-e178e1ad",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69ccddd651f817894d3f03fd_IMG_6295_poster.0000000.jpg": {
+  "id": "img-6295-poster-0000000-c79eafb2",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d75f87e1d14a1d4c734c5d_biosliper.jpg": {
+  "id": "biosliper-f125a50a",
+  "w": 1000,
+  "h": 1500,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8d84c62df4d902eb1d1f1_photo_2024-02-04_13-27-11.webp": {
+  "id": "photo-2024-02-04-13-27-11-8320adf5",
+  "w": 1076,
+  "h": 723,
+  "widths": [
+   480,
+   960,
+   1076
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8d84cde20939cf2fa6947_Untitled-2.webp": {
+  "id": "untitled-2-caa45b26",
+  "w": 787,
+  "h": 448,
+  "widths": [
+   480,
+   787
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8d84ec1919a3848e84475_TRU_0101-copy.webp": {
+  "id": "tru-0101-copy-5012207d",
+  "w": 2000,
+  "h": 1332,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8d84f7aaa2213d22403e9_Untitled-3.webp": {
+  "id": "untitled-3-9d1a632f",
+  "w": 1150,
+  "h": 682,
+  "widths": [
+   480,
+   960,
+   1150
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb31221be907b6d0274_%D0%B4%D0%BE-1%20(1).webp": {
+  "id": "1-1-a6360520",
+  "w": 405,
+  "h": 359,
+  "widths": [
+   405
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb3448714da8e165d66_%D0%9F%D1%96%D1%81%D0%BB%D1%8F-1-1.webp": {
+  "id": "1-1-ce9ee133",
+  "w": 720,
+  "h": 640,
+  "widths": [
+   480,
+   720
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb3a1a3c995b65c9f72_%D0%94%D0%BE-1-2.webp": {
+  "id": "1-2-949990f2",
+  "w": 720,
+  "h": 640,
+  "widths": [
+   480,
+   720
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb3ff4edf3301846dc9_%D0%94%D0%BE-1-1.webp": {
+  "id": "1-1-e729355f",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb45ec219bf24eb4684_%D0%9F%D1%96%D1%81%D0%BB%D1%8F-1.webp": {
+  "id": "1-a44aa9dd",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb45ec219bf24eb4688_%D0%94%D0%BE-1-%E2%80%94-%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.webp": {
+  "id": "1-f1ad93e4",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb46f51811940a35e01_%D0%9F%D1%96%D1%81%D0%BB%D1%8F-1-%E2%80%94-%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.webp": {
+  "id": "1-8e726241",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb4c6eebaa29bfb2e2b_%D0%BF%D1%96%D1%81%D0%BB%D1%8F-2.webp": {
+  "id": "2-0bd98699",
+  "w": 872,
+  "h": 715,
+  "widths": [
+   480,
+   872
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb5c8c6e7e28df55881_%D0%9F%D1%96%D1%81%D0%BB%D1%8F-1-3.webp": {
+  "id": "1-3-c3d14135",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69d8eeb62b274546c6dee25a_%D0%94%D0%BE-1.webp": {
+  "id": "1-0ce1ab2f",
+  "w": 1280,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08823f2e04d558752c70f_komu-pidkhodyt-biosleeper.jpg": {
+  "id": "komu-pidkhodyt-biosleeper-77657927",
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e088f8792e30f28a2270d7_pihmentni-pliamy-foto.webp": {
+  "id": "pihmentni-pliamy-foto-b5d81a61",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e0893b2ca0b2371f7172e8_akne-foto.jpg": {
+  "id": "akne-foto-0774794e",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08972cc35771f1c40f189_hiperhidroz-foto.webp": {
+  "id": "hiperhidroz-foto-e10b63da",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e089f0c8de67c028c544a5_mimichni-zmorshky-foto.webp": {
+  "id": "mimichni-zmorshky-foto-38fa20f6",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08a95dfe550e69ab3f00f_estetychne-formuvannia-hub-foto.webp": {
+  "id": "estetychne-formuvannia-hub-foto-7ac1eaab",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08ae337fbeee72503b149_vypadannia-volossia-foto.webp": {
+  "id": "vypadannia-volossia-foto-04f92c1d",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08b288b40e96a0097d0d1_reprohramuvannia-myaziv-ta-konturu-oblychcha-foto.webp": {
+  "id": "reprohramuvannia-myaziv-ta-konturu-oblyc-adbfb29d",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69e08b74f21b82cad8338da9_estetyka-rotovoi-porozhnyny-foto.webp": {
+  "id": "estetyka-rotovoi-porozhnyny-foto-c5e314a9",
+  "w": 500,
+  "h": 388,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69f323b28b6ddd80448ccedd_%D0%92%D1%96%D0%BD%D1%96%D1%80%D0%B8%20%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D0%BD%D0%B8%D0%B9%202.webp": {
+  "id": "2-e831ea3a",
+  "w": 2000,
+  "h": 1339,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69f323b36558e76905f29040_%D0%92%D1%96%D0%BD%D1%96%D1%80%D0%B8%20%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D0%BD%D0%B8%D0%B9%201.webp": {
+  "id": "1-219ca1f9",
+  "w": 2000,
+  "h": 1339,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69f4da8fae9dc559b5a18207_IMG_1074.webp": {
+  "id": "img-1074-fecaa985",
+  "w": 2000,
+  "h": 1331,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/69f4da924150e5fd9928513f_IMG_8276.webp": {
+  "id": "img-8276-8db81d77",
+  "w": 2000,
+  "h": 1333,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a01fbee24dfc71566937_Check-Up.webp": {
+  "id": "check-up-f696ce17",
+  "w": 1280,
+  "h": 853,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a6ac8e3fe7786d69a08e_med-t1-1.webp": {
+  "id": "med-t1-1-386ae0ae",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a6f94f3545de13fbbc3b_med-t2-1.webp": {
+  "id": "med-t2-1-d60537be",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a7181bd99aeeb20fafc1_med-t3-1.webp": {
+  "id": "med-t3-1-33405ab6",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a74f515c7839ab42a487_med-t4-1.webp": {
+  "id": "med-t4-1-93b89526",
+  "w": 560,
+  "h": 440,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a56631322f03327d2bcdd02_%D0%BA%D0%BE%D1%81%D0%BC%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%20%D0%B7%2020%20%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%BC%20%D1%81%D1%82%D0%B0%D0%B6%D0%B5%D0%BC.webp": {
+  "id": "20-1b173059",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a56631330a10759865d931b_%D1%81%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%B0%D1%86%D1%8F_%D0%B7%D1%96_%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%87%D0%BD%D0%B8%D0%BC%D0%B8_%D0%B5%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B0%D0%BC%D0%B8.webp": {
+  "id": "img-bc954c8b",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a566313adaa82e00cd3be3a_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81%D0%BD%D0%B5_%D0%BF%D0%BB%D0%B0%D0%BD%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F_%D0%B4%D0%BE%D0%B3%D0%BB%D1%8F%D0%B4%D1%83_%D0%B7%D0%B0_%D1%88%D0%BA%D1%96%D1%80%D0%BE%D1%8E.webp": {
+  "id": "img-1fc2ba2a",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a56631499a9497a829fd52c_%D1%81%D0%BF%D1%96%D0%B2%D0%BF%D1%80%D0%B0%D1%86%D1%8F_%D0%B7_%D0%BF%D1%80%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BC%D0%B8_%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B0%D0%BC%D0%B8_%D0%BA%D0%BE%D1%81%D0%BC%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%96%CC%88.webp": {
+  "id": "img-986eb03e",
+  "w": 560,
+  "h": 420,
+  "widths": [
+   480,
+   560
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8dfdf35db724b383723c2d_hero-partnership.webp": {
+  "id": "hero-partnership-f0a79368",
+  "w": 900,
+  "h": 1064,
+  "widths": [
+   480,
+   900
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8ef3d64e776e899d57c60c_all-on-6-straumann.jpg": {
+  "id": "all-on-6-straumann-e01f1a21",
+  "w": 450,
+  "h": 250,
+  "widths": [
+   450
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8efea118d85dd8687c93c2_logo-curaprox.png": {
+  "id": "logo-curaprox-0e0bc40f",
+  "w": 800,
+  "h": 166,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8efea21eab55a2a385e8a3_logo-3shape.png": {
+  "id": "logo-3shape-65a06cb9",
+  "w": 360,
+  "h": 160,
+  "widths": [
+   360
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8efea25dd85d255df6148b_logo-osstem.jpg": {
+  "id": "logo-osstem-f84d6a88",
+  "w": 578,
+  "h": 346,
+  "widths": [
+   480,
+   578
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8efea2b1a7197f70423045_logo-ems.png": {
+  "id": "logo-ems-07b26b48",
+  "w": 800,
+  "h": 406,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a8f3337864c230585de70ee_logo-air-flow2.png": {
+  "id": "logo-air-flow2-706c8612",
+  "w": 500,
+  "h": 150,
+  "widths": [
+   480,
+   500
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900116cd7764f54d3a5123_%D0%BF%D0%B0%D1%80%D0%B0%D1%81%D0%BA%D0%B5%D0%B2%D0%B0.jpg": {
+  "id": "img-d1fb520e",
+  "w": 447,
+  "h": 447,
+  "widths": [
+   447
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a9001500ec37c4f7d439e8a_%D1%80%D0%B0%D0%B4%D1%96%D0%BE.png": {
+  "id": "img-005e5dff",
+  "w": 725,
+  "h": 408,
+  "widths": [
+   480,
+   725
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a90017c70b4fa85badad472_%D0%97%D0%B0%D0%B4%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D0%BB%D1%8F.jpg": {
+  "id": "img-37b3d824",
+  "w": 447,
+  "h": 447,
+  "widths": [
+   447
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a9001bdae785707567f7806_%D0%B1%D0%B5%D0%B7%20%D0%BC%D0%B5%D0%B6.png": {
+  "id": "img-f19207ad",
+  "w": 250,
+  "h": 250,
+  "widths": [
+   250
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a9001f4a42bf0f579d33a23_%D0%90%D0%BA%D0%B2%D0%B0%D1%80%D0%B5%D0%BB%D1%8C%20(1).png": {
+  "id": "1-3823d0b4",
+  "w": 382,
+  "h": 333,
+  "widths": [
+   382
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900253e23d84f75d23269c_%D1%80%D1%96%D0%B4%D0%BD%D1%96.png": {
+  "id": "img-99089282",
+  "w": 618,
+  "h": 232,
+  "widths": [
+   480,
+   618
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a90028fd79381376326b847_%D0%91%D0%A4%20%D1%81%D0%B2.%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B8%D0%BD%D0%B0.jpg": {
+  "id": "img-3d86433c",
+  "w": 1184,
+  "h": 1280,
+  "widths": [
+   480,
+   960,
+   1184
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900b566001358cc8daa7fd_%D1%83%D0%BD%D1%96%D0%BB%D0%B0%D0%B1.png": {
+  "id": "img-3f095167",
+  "w": 840,
+  "h": 240,
+  "widths": [
+   480,
+   840
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900b8434be08a3cc22da82_%D1%88%D0%B5%D0%B2%D1%87.%20%D0%B3%D0%B0%D0%B8%CC%86.jpg": {
+  "id": "img-dc8fc8a4",
+  "w": 447,
+  "h": 447,
+  "widths": [
+   447
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900b8d8073883a3f5df66b_%D0%BC%D0%B0%D1%81%D0%B0%D0%B6.jpg": {
+  "id": "img-ec76bdba",
+  "w": 447,
+  "h": 447,
+  "widths": [
+   447
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a900b974889a4ba57b52a1a_Rotary_International_Logo.svg.png": {
+  "id": "rotary-international-logo-svg-9441e009",
+  "w": 2000,
+  "h": 754,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6ac7c76d0ba2310eb9d2ff34_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D1%8F%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D1%96%D1%8F_1.webp": {
+  "id": "1-0516fc98",
+  "w": 728,
+  "h": 410,
+  "widths": [
+   480,
+   728
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6ac7c76d6180854912a8254a_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D1%8F%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D1%96%D1%8F_2.webp": {
+  "id": "2-9943a54f",
+  "w": 592,
+  "h": 360,
+  "widths": [
+   480,
+   592
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6ac7c76d710cc950cea4f616_%D0%9D%D0%B5%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D1%96%D1%8F_5.webp": {
+  "id": "5-2d7638b7",
+  "w": 592,
+  "h": 360,
+  "widths": [
+   480,
+   592
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6ac7c76dc5794e50a0cfad35_%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%BD%D1%8F_%D0%B4%D0%BE_%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D1%8F_%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D1%96%D1%8F_3.webp": {
+  "id": "3-d991d8af",
+  "w": 592,
+  "h": 360,
+  "widths": [
+   480,
+   592
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6ac7c78ce80ecb676b8aae88_%D0%9F%D1%80%D1%8F%D0%BC%D0%B0%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B0%D1%86%D1%96%D1%8F_4.webp": {
+  "id": "4-180c967e",
+  "w": 592,
+  "h": 360,
+  "widths": [
+   480,
+   592
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1ae39c1d2e9245df23518_blog-1.webp": {
+  "id": "blog-1-7abffc4b",
+  "w": 720,
+  "h": 480,
+  "widths": [
+   480,
+   720
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1b6d83636d8d4033ff662_blog-3.webp": {
+  "id": "blog-3-3cdd7953",
+  "w": 520,
+  "h": 400,
+  "widths": [
+   480,
+   520
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1b6f945f676ed5cf5826a_blog-4.webp": {
+  "id": "blog-4-53775c4b",
+  "w": 520,
+  "h": 400,
+  "widths": [
+   480,
+   520
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749ee5d67b6666544d094c0_blog-1.jpg": {
+  "id": "blog-1-fefd7633",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749ee9ec74b3f0e4252147e_blog-2.jpg": {
+  "id": "blog-2-8e35a68a",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749eecc67d71376191e649a_blog-3.jpg": {
+  "id": "blog-3-c1c7389f",
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/677fb8b57cd8cbc789666e62_photo_2024-12-09_10-44-54.jpg": {
+  "id": "photo-2024-12-09-10-44-54-a484f09d",
+  "w": 1280,
+  "h": 889,
+  "widths": [
+   480,
+   960,
+   1280
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67879adaec076bc073bf92d6_photo_2024-08-02_08-45-18.jpg": {
+  "id": "photo-2024-08-02-08-45-18-32d10546",
+  "w": 960,
+  "h": 1280,
+  "widths": [
+   480,
+   960
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6787d0683b96d13b975021e6_viniry1-860x485.jpg": {
+  "id": "viniry1-860x485-4a987a86",
+  "w": 860,
+  "h": 485,
+  "widths": [
+   480,
+   860
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67ab2f6476acef85ceb2c48f_viniri-zi-sklokeramiki-osoblivosti-vstanovlennya-foto-1.jpg": {
+  "id": "viniri-zi-sklokeramiki-osoblivosti-vstan-cdd6dbc1",
+  "w": 1213,
+  "h": 809,
+  "widths": [
+   480,
+   960,
+   1213
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67af3e660d1c23c8ddc6abf0_Frame%20295.png": {
+  "id": "frame-295-15cc752c",
+  "w": 1216,
+  "h": 640,
+  "widths": [
+   480,
+   960,
+   1216
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/684a9340a16008e5956ec3b5_reabilitaciya-pislya-implantaciyi-zubiv.jpg": {
+  "id": "reabilitaciya-pislya-implantaciyi-zubiv-095db09a",
+  "w": 2000,
+  "h": 1331,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6862450c5dec91e7214f6140_TRUC9563%201.webp": {
+  "id": "truc9563-1-614695c5",
+  "w": 574,
+  "h": 860,
+  "widths": [
+   480,
+   574
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/68624a2994e497e2e46f1d3f_%D0%90%D0%BB%D1%96%D0%BD%D0%B0%20%D0%91%D1%80%D0%B8%D0%BD%D1%8C%20-%20%D0%B7%D1%83%D0%B1%D0%BD%D0%B8%D0%B9%20%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA.webp": {
+  "id": "img-07b6f13e",
+  "w": 574,
+  "h": 860,
+  "widths": [
+   480,
+   574
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/68d29f20e8e5c6c609cbdcae_breketi-chi-elayneri.jpg": {
+  "id": "breketi-chi-elayneri-c249429f",
+  "w": 1067,
+  "h": 711,
+  "widths": [
+   480,
+   960,
+   1067
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149ab0f725647197b2c36a_ponomar.webp": {
+  "id": "ponomar-2a31f97a",
+  "w": 437,
+  "h": 768,
+  "widths": [
+   437
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149aba00f14af00b2d6dfa_lus.webp": {
+  "id": "lus-624261bd",
+  "w": 321,
+  "h": 480,
+  "widths": [
+   321
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149ad283c01f7f4d3acb1c_grynavich.webp": {
+  "id": "grynavich-81835ab5",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149adb6b5b29b799279b23_Yarish.webp": {
+  "id": "yarish-0320ef1a",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149b111161792dceda6fc4_snyak.webp": {
+  "id": "snyak-539fa337",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149b1b11e8cbcb70b0f604_kalushny.webp": {
+  "id": "kalushny-3ca5e606",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149b27ee2978af4c8c587d_shlyakhta.webp": {
+  "id": "shlyakhta-247d6cae",
+  "w": 448,
+  "h": 557,
+  "widths": [
+   448
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149b2fd624b9ea6cc76194_ivanciv_o.webp": {
+  "id": "ivanciv-o-9dc70900",
+  "w": 512,
+  "h": 768,
+  "widths": [
+   480,
+   512
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6922f46f4ffa72d4d7099cfb_bigan-removebg-preview.webp": {
+  "id": "bigan-removebg-preview-3b8eb4da",
+  "w": 408,
+  "h": 612,
+  "widths": [
+   408
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6922f52c673c4b16cc37800b_ivanciv_a.webp": {
+  "id": "ivanciv-a-51a51560",
+  "w": 600,
+  "h": 811,
+  "widths": [
+   480,
+   600
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236ee2c4d3dc4a76a06992_feedback-11.webp": {
+  "id": "feedback-11-da8a9dc5",
+  "w": 491,
+  "h": 705,
+  "widths": [
+   480,
+   491
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236eea98712eeacd649527_feedback-12.webp": {
+  "id": "feedback-12-c277a3ab",
+  "w": 689,
+  "h": 878,
+  "widths": [
+   480,
+   689
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236ef3a42b0a184f2cc773_feedback-15.webp": {
+  "id": "feedback-15-42e9610b",
+  "w": 1004,
+  "h": 1021,
+  "widths": [
+   480,
+   960,
+   1004
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f1bcd4eac4ee24a9acd_feedback-4.webp": {
+  "id": "feedback-4-f35dc7b5",
+  "w": 554,
+  "h": 480,
+  "widths": [
+   480,
+   554
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f4591db29d44839ef63_feedback-5.webp": {
+  "id": "feedback-5-c771ec27",
+  "w": 780,
+  "h": 480,
+  "widths": [
+   480,
+   780
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f4d07b6f0b6dcf09453_feedback-6.webp": {
+  "id": "feedback-6-e52bd540",
+  "w": 854,
+  "h": 465,
+  "widths": [
+   480,
+   854
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f54ef27bc15ca61b16f_feedback-2.webp": {
+  "id": "feedback-2-4a4ed2ee",
+  "w": 754,
+  "h": 480,
+  "widths": [
+   480,
+   754
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f6460ad28b0d4299133_feedback-3.webp": {
+  "id": "feedback-3-a4d846d4",
+  "w": 852,
+  "h": 480,
+  "widths": [
+   480,
+   852
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6953c947d602dd2a84576c7c_viktoriya-kulyavec-likar-ortoped.png": {
+  "id": "viktoriya-kulyavec-likar-ortoped-ec5c5412",
+  "w": 412,
+  "h": 606,
+  "widths": [
+   412
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6953dea203eab3b018f11864_sofiya-ivanciv-likar.png": {
+  "id": "sofiya-ivanciv-likar-2dbab868",
+  "w": 408,
+  "h": 612,
+  "widths": [
+   408
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6953df50f03c26feba8b7e60_polina-suhenko-paradontolog.png": {
+  "id": "polina-suhenko-paradontolog-c13053bd",
+  "w": 408,
+  "h": 612,
+  "widths": [
+   408
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/695f88598c93ec8ba1edd93a_oleksiy-motruk.png": {
+  "id": "oleksiy-motruk-c417ed96",
+  "w": 408,
+  "h": 612,
+  "widths": [
+   408
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6968ccb4f4ad312c130f7f2d_parodontit-prichini-simptomi.jpg": {
+  "id": "parodontit-prichini-simptomi-ee3f5420",
+  "w": 2000,
+  "h": 1331,
+  "widths": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69e086f5124d0fad2570c438_pavlo-troieckiy-likar.png": {
+  "id": "pavlo-troieckiy-likar-26ff80a8",
+  "w": 800,
+  "h": 1200,
+  "widths": [
+   480,
+   800
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69f1f38dcc15c785218b1e84_dudun-irena.png": {
+  "id": "dudun-irena-b145b8b0",
+  "w": 852,
+  "h": 1280,
+  "widths": [
+   480,
+   852
+  ],
+  "alpha": true
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69fc70937986d257e24d9847_Mandibular%20Advancement%20Devices.jpg": {
+  "id": "mandibular-advancement-devices-1a2bcccb",
+  "w": 900,
+  "h": 600,
+  "widths": [
+   480,
+   900
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a1eada27abd9ffc0906bc19_elayneri-sho-take.jpg": {
+  "id": "elayneri-sho-take-5838400a",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a1eafa2af6e4be91e4b495a_pulpit-zuba.jpg": {
+  "id": "pulpit-zuba-9453a9cf",
+  "w": 1000,
+  "h": 665,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a26873517a2bfa17b3ace1e_dlia-choho-vydaliaty-zuby-mudrosti.jpg": {
+  "id": "dlia-choho-vydaliaty-zuby-mudrosti-40493f4f",
+  "w": 1000,
+  "h": 667,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ },
+ "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a9a8f32f69e7fb331fc09e2_son-i-zuby-bruksyzm-apnoe.jpg": {
+  "id": "son-i-zuby-bruksyzm-apnoe-cc9b72d3",
+  "w": 1000,
+  "h": 665,
+  "widths": [
+   480,
+   960,
+   1000
+  ],
+  "alpha": false
+ }
+}

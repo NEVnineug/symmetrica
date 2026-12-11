@@ -1,0 +1,60 @@
+{
+  "key": "testimonials",
+  "orig_path": "/testimonials",
+  "meta_title": "Відгуки | Symmetrica",
+  "meta_description": "Відгуки пацієнтів про стоматологічну клініку Symmetrica. Якщо у Вас є побажання, висловіть їх та допоможіть нам стати кращими.",
+  "h1": "Відгуки наших пацієнтів",
+  "hero_sub": null,
+  "hero_points": [],
+  "hero_image": null,
+  "summary": null,
+  "sections": [
+    {
+      "type": "reviews",
+      "heading": "Відгуки наших пацієнтів",
+      "items": [
+        {
+          "title": "Наталія",
+          "tag": "тотальна реабілітація",
+          "text": "Сьогодні була в цій клініці вперше і враження тільки найкращі! Зразу видно професійний підхід + чітко пояснюють, що як і чому робиться, який варіант чим кращий і т. д. Однозначно буду рекомендувати друзям.",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236ee2c4d3dc4a76a06992_feedback-11.webp",
+          "alt": "Наталія",
+          "video": "https://www.youtube.com/watch?v=kHAxvsiAV68"
+        },
+        {
+          "title": "Олег Тягнизуб",
+          "tag": "Видалення та чистка",
+          "text": "В клініці працюють справжні професіонали!!! З великою відповідальністю відносяться до пацієнтів,знаходять ефективні рішення проблеми.А саме:головний лікар Іванців А.О.,а терапевту Ірені Ігорівні особисто вдячна за ювелірну роботу і естетичну посмішку)))Рекомендую!",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236eea98712eeacd649527_feedback-12.webp",
+          "alt": "Олег Тягнизуб",
+          "video": "https://www.youtube.com/watch?v=FYN9BmetAfs"
+        },
+        {
+          "title": "Юрій",
+          "tag": "тотальна реабілітація",
+          "text": "У мене був великий дефект у передніх зубах, і я дуже хвилювався за свою посмішку. Лікарі клініки зробили реставрацію, яка виглядає просто ідеально. Тепер я знову можу посміхатися без сорому!",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236ef3a42b0a184f2cc773_feedback-15.webp",
+          "alt": "Юрій",
+          "video": "https://www.youtube.com/watch?v=2pahMp1EmQs"
+        },
+        {
+          "title": "Катерина",
+          "tag": "вирішення проблем з суглобами",
+          "text": "Я довго шукала клініку, де могли б допомогти з повною реабілітацією після втрати декількох зубів. Тут мені запропонували комплексний підхід, який включав і імплантацію, і відновлення естетики посмішки. Тепер я впевнено посміхаюся і відчуваю себе чудово!",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69236f1bcd4eac4ee24a9acd_feedback-4.webp",
+          "alt": "Катерина",
+          "video": "https://www.youtube.com/watch?v=RX5qEsZ4NCg"
+        }
+      ]
+    }
+  ],
+  "prices": [],
+  "faq": [],
+  "videos": [
+    "https://www.youtube.com/watch?v=kHAxvsiAV68",
+    "https://www.youtube.com/watch?v=FYN9BmetAfs",
+    "https://www.youtube.com/watch?v=2pahMp1EmQs",
+    "https://www.youtube.com/watch?v=RX5qEsZ4NCg"
+  ],
+  "notes": "Page shows 4 reviews with a \"загрузити ще\" (load more, ?69eadd46_page=2) pagination button; only the first 4 are in the source. Every review photo opens a YouTube video review. Review tags look mismatched with text (e.g. Катерина: tag \"вирішення проблем з суглобами\", text about implants). H1 in source is lowercase (\"відгуки наших пацієнтів\")."
+}

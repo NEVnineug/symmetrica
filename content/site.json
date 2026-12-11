@@ -1,0 +1,91 @@
+{
+  "name": "Symmetrica",
+  "legalName": "Центр стоматологічного відновлення Symmetrica",
+  "slogan": [
+    "Здоров'я зсередини.",
+    "Здоров'я зовні."
+  ],
+  "domain": "https://symmetrica.ua",
+  "phone": "+380972904333",
+  "phoneDisplay": "+38 (097) 290-43-33",
+  "email": "symmetricalviv@gmail.com",
+  "hours": [
+    [
+      "Пн – Пт",
+      "09:00 – 20:00"
+    ],
+    [
+      "Сб",
+      "09:00 – 19:00"
+    ],
+    [
+      "Нд",
+      "вихідний"
+    ]
+  ],
+  "hoursNote": "Без перерв 6 днів на тиждень",
+  "address": "м. Львів, вул. Щирецька, 36, 2-й поверх",
+  "addressShort": "Львів, вул. Щирецька, 36",
+  "geo": {
+    "lat": 49.8105747,
+    "lng": 23.9736803
+  },
+  "mapUrl": "https://maps.app.goo.gl/3i4PcwVAdmsAuyB57",
+  "tourUrl": "https://www.youtube.com/watch?v=QWl7lIh9HNE",
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/symmetrica_dent/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/SymmetricaDent/"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@symmetrica_dent"
+    }
+  ],
+  "google": {
+    "rating": "4.9",
+    "count": "1200+",
+    "url": "https://share.google/CucRuY7YitDlaNTuG"
+  },
+  "locations": [
+    {
+      "brand": "Symmetrica",
+      "title": "Центр стоматологічного відновлення",
+      "address": "Львів, вул. Щирецька, 36",
+      "plus": "RX6F+6F Львів",
+      "map": "https://maps.app.goo.gl/4dLqvBG8H3aJf9Ku6",
+      "tour": "https://www.youtube.com/watch?v=QWl7lIh9HNE",
+      "main": true
+    },
+    {
+      "brand": "Акварель",
+      "title": "Сімейна стоматологія",
+      "address": "Львів, вул. Дністерська, 27",
+      "plus": "R28X+45 Львів",
+      "map": "https://maps.app.goo.gl/PvU3Gi8w5cZQatRv9"
+    },
+    {
+      "brand": "Акварель",
+      "title": "Сімейна стоматологія",
+      "address": "Винники, вул. Ринок, 1",
+      "plus": "R47M+RH Винники",
+      "map": "https://maps.app.goo.gl/m8P31az2Jw9WDFj46"
+    }
+  ],
+  "integrations": {
+    "productionHost": "symmetrica.ua",
+    "gtm": "GTM-NVXVDFBG",
+    "fbPixel": "1044480906276475",
+    "binotel": {
+      "chat": "BemZMaRbtDwGyhh5ofp2",
+      "getcall": "vdb8mewzdtmhfsvqimnn"
+    },
+    "formEndpoint": ""
+  },
+  "phone2": "+380322904333",
+  "phone2Display": "+38 (032) 290-43-33"
+}

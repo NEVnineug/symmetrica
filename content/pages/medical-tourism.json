@@ -1,0 +1,254 @@
+{
+  "orig_path": "/medical-tourism",
+  "h1": "Медичний туризм",
+  "hero_sub": "Накопичений досвід, широкі діагностичні та реабілітаційні можливості Центру Symmetrica дають сьогодні змогу запропонувати нашим іноземним пацієнтам комплексні плани лікування в стислі терміни.",
+  "hero_points": [
+    "Приїжджаючи в Україну, пацієнти можуть оперативно вирішити складні стоматологічні проблеми в Центрі Symmetrica в термін від 7 днів до 1 місяця.",
+    "Скеровуючи запит на лікування, наші пацієнти отримують дистанційну консультацію, ознайомлюються з орієнтовним планом робіт та попереднім прорахунком вартості."
+  ],
+  "hero_image": null,
+  "summary": "Symmetrica пропонує іноземним пацієнтам комплексні плани лікування в стислі терміни — від 7 днів до 1 місяця, з дистанційною консультацією та попереднім прорахунком вартості.",
+  "sections": [
+    {
+      "type": "steps",
+      "heading": "Як проходить лікування для іноземних пацієнтів",
+      "items": [
+        {
+          "title": "Запит на лікування",
+          "text": "Пацієнт скеровує запит на лікування (контакти: телефон, e-mail, соцмережі — див. нижче)."
+        },
+        {
+          "title": "Дистанційна консультація",
+          "text": "Пацієнт отримує дистанційну консультацію."
+        },
+        {
+          "title": "Орієнтовний план і прорахунок вартості",
+          "text": "Пацієнт ознайомлюється з орієнтовним планом робіт та попереднім прорахунком вартості."
+        },
+        {
+          "title": "Приїзд та лікування в Центрі Symmetrica",
+          "text": "Приїжджаючи в Україну, пацієнти можуть оперативно вирішити складні стоматологічні проблеми в Центрі Symmetrica в термін від 7 днів до 1 місяця."
+        },
+        {
+          "title": "Документи для страхових виплат",
+          "text": "Для осіб, застрахованих за програмами медичного страхування, надається пакет документів для грошової виплати (див. нижче)."
+        }
+      ]
+    },
+    {
+      "type": "packages",
+      "heading": "Комплексні пакетні пропозиції",
+      "items": [
+        {
+          "title": "Пакет All-on-4 одна щелепа Ostem/Cortex",
+          "text": "Рекомендується для тих, хто повністю або майже повністю втратив зуби на одній або двох щелепах, та обирає для себе протезування на імплантах.",
+          "list": [
+            "Виключно для пацієнтів з-за кордону"
+          ],
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a6ac8e3fe7786d69a08e_med-t1-1.webp",
+          "alt": "",
+          "url": "/paket-all-on-4-odna-shchelepa"
+        },
+        {
+          "title": "Пакет All-on-4 одна щелепа Straumann",
+          "text": "Рекомендується для тих, хто повністю або майже повністю втратив зуби на одній або двох щелепах, та обирає для себе протезування на імплантах.",
+          "list": [
+            "Виключно для пацієнтів з-за кордону"
+          ],
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a6f94f3545de13fbbc3b_med-t2-1.webp",
+          "alt": "",
+          "url": "/paket-all-on-4-odna-shchelepa-straumann"
+        },
+        {
+          "title": "Пакет All-on-4 / All-on-6 дві щелепи Ostem/Cortex",
+          "text": "Рекомендується для тих, хто повністю або майже повністю втратив зуби на одній або двох щелепах, та обирає для себе протезування на імплантах.",
+          "list": [
+            "Виключно для пацієнтів з-за кордону"
+          ],
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a7181bd99aeeb20fafc1_med-t3-1.webp",
+          "alt": "",
+          "url": "/paket-all-on-4-all-on-6-dvi-shchelepi"
+        },
+        {
+          "title": "Пакет All-on-4 / All-on-6 дві щелепи Straumann",
+          "text": "Рекомендується для тих, хто повністю або майже повністю втратив зуби на одній або двох щелепах, та обирає для себе протезування на імплантах.",
+          "list": [
+            "Виключно для пацієнтів з-за кордону"
+          ],
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a74f515c7839ab42a487_med-t4-1.webp",
+          "alt": "",
+          "url": "/paket-all-on-4-all-on-6-straumann"
+        },
+        {
+          "title": "Dental Check-Up",
+          "text": "Рекомендується для тих, хто попередньо хоче познайомитися з клінікою, зрозуміти складність своєї стоматологічної проблеми та обговорити з лікарем подальший план лікування.",
+          "list": [
+            "Одноденний тур"
+          ],
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/6a29a01fbee24dfc71566937_Check-Up.webp",
+          "alt": "",
+          "url": "/dental-check-up"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Документи для медичного страхування",
+      "lead": "Для осіб, які застраховані за програмами медичного страхування, стоматологічний центр Symmetrica надає весь пакет документів, необхідний для грошової виплати за медичним страхуванням як на території України, так і за кордоном:",
+      "items": [
+        {
+          "title": "Рахунок на оплату наданих медичних послуг.",
+          "text": null
+        },
+        {
+          "title": "Акт виконаних робіт з докладним описом наданих медичних послуг та їхньої вартості.",
+          "text": null
+        },
+        {
+          "title": "Фіскальний чек, що підтверджує оплату наданих медичних послуг.",
+          "text": null
+        },
+        {
+          "title": "Копію установчих документів.",
+          "text": null
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Нам довіряють",
+      "lead": "Країни, звідки до нас приїжджають пацієнти.",
+      "items": [
+        {
+          "title": "Польща",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b9f80f2f207388cf01a3d8_poland.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Казахстан",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a333d3b51010b00dc_kazakhstan.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Португалія",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a92a45507568eb8b3_portugal.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Австралія",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a2f653900315ad688_australia.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Франція",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63f3333979ebe2d6503_france.webp",
+          "alt": "flag"
+        },
+        {
+          "title": "ОАЕ",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63cca65379243933bd4_united-arab-emirates.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Італія",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63aab078ed617021b7e_italy.webp",
+          "alt": "flag"
+        },
+        {
+          "title": "США",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab63a1d24f90bbeb2dab9_usa.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Угорщина",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab639687db05e671f6fea_hungary.webp",
+          "alt": "flag"
+        },
+        {
+          "title": "Німеччина",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65b9f80fa331f6649f796c2b_germany.png",
+          "alt": "flag"
+        },
+        {
+          "title": "Норвегія",
+          "text": null,
+          "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/65bab639d7c6a050b9027b49_norway.png",
+          "alt": "flag"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "heading": "Комплексні плани лікування для іноземних клієнтів",
+      "lead": "Що входить у сервіс для іноземних пацієнтів:",
+      "items": [
+        {
+          "title": "Трансфер корпоративним електрокаром"
+        },
+        {
+          "title": "Організація проживання та розважальної програми"
+        },
+        {
+          "title": "Комунікація з персоналом на різних мовах"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Контакти для іноземних пацієнтів",
+      "items": [
+        {
+          "title": "Телефон",
+          "text": "+38 (097) 290-43-33",
+          "url": "tel:+380972904333"
+        },
+        {
+          "title": "E-mail",
+          "text": "symmetricalviv@gmail.com",
+          "url": "mailto:symmetricalviv@gmail.com"
+        },
+        {
+          "title": "Instagram",
+          "text": "symmetrica_dent",
+          "url": "https://www.instagram.com/symmetrica_dent/"
+        },
+        {
+          "title": "Facebook",
+          "text": "SymmetricaDent",
+          "url": "https://www.facebook.com/SymmetricaDent/"
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "heading": "Symmetrica Medical Group 3D",
+      "lead": "Відвідайте центри відновлення стоматологічного здоров'я прямо зараз завдяки 3D-туру",
+      "items": [
+        {
+          "title": "Дивитись 3D-тур",
+          "text": null,
+          "url": "https://www.youtube.com/watch?v=QWl7lIh9HNE"
+        }
+      ]
+    }
+  ],
+  "prices": [],
+  "faq": [],
+  "videos": [
+    "https://www.youtube.com/watch?v=QWl7lIh9HNE"
+  ],
+  "notes": "Page has no explicit numbered step process; the 5 steps were assembled from hero text (request -> remote consultation -> plan/preliminary price -> 7 days-1 month treatment) plus insurance docs; step 1 contact text is my wiring, not source. Stat counters show 0 in text dump; real values (12 countries, 19 years, 3176 patients) taken from HTML data attributes. Only 11 distinct country flags listed (source repeats the marquee ~9 times) despite counter 12. Package pages have no prices on this page. Phone/e-mail/Instagram/Facebook taken from page HTML (header/footer), not visible body text; Webflow footer may be global. Hero says 'Приїжджаючи... 7 днів до 1 місяця'. Locations block skipped as global; 3D tour link kept. 'ДІЗНАТИСЬ БІЛЬШЕ' dark block links to the page itself.",
+  "key": "medical-tourism",
+  "meta_title": "Стоматологічний туризм Україна, Львів",
+  "meta_description": "Symmetrica пропонує іноземним пацієнтам комплексне лікування зубів у стислі терміни, дистанційні консультації та попередній прорахунок вартості."
+}

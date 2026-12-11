@@ -1,0 +1,17 @@
+{
+  "name": "symmetrica-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Symmetrica — центр стоматологічного відновлення. Статичний сайт.",
+  "type": "module",
+  "scripts": {
+    "images": "node build/fetch-images.mjs",
+    "build": "node build/build.mjs",
+    "serve": "node build/serve.mjs",
+    "check": "node build/check.mjs"
+  },
+  "devDependencies": {
+    "potrace": "^2.1.8",
+    "sharp": "^0.35.6"
+  }
+}

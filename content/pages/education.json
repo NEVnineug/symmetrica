@@ -1,0 +1,208 @@
+{
+  "key": "education",
+  "orig_path": "/education",
+  "meta_title": "Стоматологічні курси Львів - Symmetrica Education",
+  "meta_description": "Отримайте знання, навички та практику: курси 1-дня, стажування з менторством, формат для лікарів, асистентів і техніків. Сертифікат після завершення.",
+  "h1": "Symmetrica Education — стоматологічні курси у Львові",
+  "hero_sub": "Symmetrica Education – це простір для розвитку професійної експертизи та формування здорової свідомості.",
+  "hero_points": [],
+  "hero_image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b1e8de1eb5caa50fecb03_77b438c34daabd9f76d3f595f2f9ae11d95b7e4f.webp",
+  "summary": "Symmetrica Education – це простір для розвитку професійної експертизи та формування здорової свідомості.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Місія",
+      "paragraphs": [
+        "Місія Symmetrica Education - це не просто навчання. Це трансформація професійної особистості через досвід, менторство та реальну практику в серці клінічного процесу.",
+        "Ми створюємо освіту, що дає не лише нові знання, а й змінює підхід до роботи, лікування та способу життя."
+      ],
+      "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b333aa514f88b9ab5382d_%D1%84%D0%BE%D1%82%D0%BE.webp"
+    },
+    {
+      "type": "cards",
+      "heading": "Наші ключові принципи",
+      "items": [
+        {
+          "title": "Експертиза",
+          "text": "Ми даємо не просто знання, а глибоке розуміння сучасної стоматології та її впливу на здоров’я людини."
+        },
+        {
+          "title": "Цілісний підхід",
+          "text": "Стоматологія – це не лише про зуби, а й про дихання, сон, імунітет, нервову систему, довголіття. Ми вчимо дивитися на пацієнта як на єдину систему."
+        },
+        {
+          "title": "Overdelivery",
+          "text": "Ми даємо більше, ніж очікують – більше знань, більше практики, більше можливостей."
+        },
+        {
+          "title": "Розвиток",
+          "text": "Ми навчаємо не лише лікарів, а й пацієнтів, адже усвідомлений пацієнт = ефективне лікування."
+        },
+        {
+          "title": "Система",
+          "text": "Усі знання структуровані у чіткі протоколи та алгоритми, що можна застосовувати на практиці вже завтра."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Наші діючі курси",
+      "items": [
+        {
+          "title": "Кофердам: базові навички за 1 день!",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Марія Лис"
+          ],
+          "url": "/education-course/koferdam-bazovi-navichki-za-1-den-copy-2",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149aba00f14af00b2d6dfa_lus.webp",
+          "alt": "Марія Лис"
+        },
+        {
+          "title": "Лікування дітей під анестезією",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Рачинська Марта"
+          ],
+          "url": "/education-course/likuvannya-ditey-pid-anesteziieyu-vpevnenist-u-kozhnomu-kroci-copy",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6862450c5dec91e7214f6140_TRUC9563%201.webp",
+          "alt": "Рачинська Марта"
+        },
+        {
+          "title": "Невідкладні стани в стоматології",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Олександр Біган"
+          ],
+          "url": "/education-course/koferdam-bazovi-navichki-za-1-den-copy",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6922f46f4ffa72d4d7099cfb_bigan-removebg-preview.webp",
+          "alt": "Олександр Біган"
+        },
+        {
+          "title": "Вступ в ортопедію: Непрямі реставрації",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Андрій Гриневич"
+          ],
+          "url": "/education-course/vstup-v-ortopediu",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149ad283c01f7f4d3acb1c_grynavich.webp",
+          "alt": "Андрій Гриневич"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Наші майбутні курси: Готуються:",
+      "items": [
+        {
+          "title": "Прямі реставрації",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Марія Лис"
+          ],
+          "url": "/education-course/pryami-restavratsii-front-teeth",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69149aba00f14af00b2d6dfa_lus.webp",
+          "alt": "Марія Лис"
+        },
+        {
+          "title": "Базовий курс для асистентів",
+          "text": null,
+          "list": [
+            "Офлайн"
+          ],
+          "url": "/education-course/dentist-assistant-101",
+          "alt": ""
+        },
+        {
+          "title": "Зубний технік в реальній стоматології",
+          "text": null,
+          "list": [
+            "Офлайн",
+            "Лектор: Аліна Бринь"
+          ],
+          "url": "/education-course/dental-engeneer-in-stomatology",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/68624a2994e497e2e46f1d3f_%D0%90%D0%BB%D1%96%D0%BD%D0%B0%20%D0%91%D1%80%D0%B8%D0%BD%D1%8C%20-%20%D0%B7%D1%83%D0%B1%D0%BD%D0%B8%D0%B9%20%D1%82%D0%B5%D1%85%D0%BD%D1%96%D0%BA.webp",
+          "alt": "Аліна Бринь"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Індивідуальні стажування",
+      "paragraphs": [
+        "Індивідуальне стажування по програмі Symmetrica Education— це не навчання. Це трансформація професійної особистості через досвід.",
+        "Отримайте глибоке занурення в клінічну практику у сучасній клініці Symmetrica.",
+        "Ми не просто відкриваємо двері — ми впускаємо у свій підхід, культуру, ритм, діагностику та філософію:"
+      ],
+      "image": "https://cdn.prod.website-files.com/65b22ee2a70bd488c02e918e/681b33395acd11cf6d30edb5_Rectangle%201459.webp",
+      "alt": "A young girl getting her teeth checked by a dentist."
+    },
+    {
+      "type": "list",
+      "heading": "Формати стажування",
+      "items": [
+        {
+          "title": "діючих стоматологів",
+          "text": null
+        },
+        {
+          "title": "асистентів стоматологів",
+          "text": null
+        },
+        {
+          "title": "студентів/інтернів",
+          "text": null
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "heading": "Що ви заберете з собою після стажування?",
+      "items": [
+        {
+          "title": "Не просто знання — бачення:",
+          "text": "Ви навчитесь “читати” пацієнта глибше, працювати не за шаблоном, а з усвідомленням."
+        },
+        {
+          "title": "Зворотний зв’язок, який формує:",
+          "text": "Ментор не “оцінює” — він показує куди рости й як саме. Без пафосу. З практики."
+        },
+        {
+          "title": "Спільна практика з ментором:",
+          "text": "Не лекція. Не курс. Це — день (або більше) поруч із лікарем, який не читає, а живе своєю справою."
+        },
+        {
+          "title": "Можливість стати частиною команди:",
+          "text": "Найкращі — залишаються. Ми ростимо експертів, з якими хочеться працювати пліч-о-пліч."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Слідкуйте за нами",
+      "items": [
+        {
+          "title": "Telegram",
+          "url": "https://t.me/+380672438872"
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/share/1FvK8fdokp/?mibextid=wwXIfr"
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/symmetrica_education_dent"
+        }
+      ]
+    }
+  ],
+  "prices": [],
+  "faq": [],
+  "videos": [],
+  "notes": "H1 in source is English \"Education\". Pull-quote under H1 used as hero_sub. A \"40 балів БПР\" badge exists in HTML but is hidden (is-hidden) so omitted. Basic course for assistants has no lecturer and a placeholder image (image null). Course \"Невідкладні стани в стоматології\" has URL slug ending \"koferdam-...-copy\" (source slug oddity). Sign-up forms (course select list: Кофердам, Лікування дітей під анестезією, Невідкладні стани, Вступ в ортопедію, Прямі реставрації, Базовий курс для асистентів, Зубний технік в реальній стоматології) and stage-internship form not extracted. Lecturer names are in \"Прізвище Ім’я\" order for two items as in source."
+}

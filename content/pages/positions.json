@@ -1,0 +1,30 @@
+{
+  "key": "positions",
+  "orig_path": "/positions",
+  "meta_title": "Відкриті вакансії в Symmetrica Medical Group",
+  "meta_description": "Шукаємо талановитих лікарів, адміністраторів і асистентів 🦷 Станьте частиною сучасної клініки. Професійне зростання, стабільність і можливість працювати поруч із найкращими фахівцями.",
+  "h1": "Відкриті вакансії в Symmetrica Medical Group",
+  "hero_sub": null,
+  "hero_points": [],
+  "hero_image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67879adaec076bc073bf92d6_photo_2024-08-02_08-45-18.jpg",
+  "summary": null,
+  "sections": [
+    {
+      "type": "cards",
+      "heading": null,
+      "items": [
+        {
+          "title": "Запрошуємо на роботу в наш центр Асистента стоматолога!",
+          "text": "Вакансія асистента стоматолога в Symmetrica: Львів (Щирецька, 36 і Дністерська, 27) та Винники. Офіційне працевлаштування, соцпакет і можливість розвитку.",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67879adaec076bc073bf92d6_photo_2024-08-02_08-45-18.jpg",
+          "alt": "Вакансія асистента стоматолога в Symmetrica: Львів (Щирецька, 36 і Дністерська, 27) та Винники. Офіційне працевлаштування, соцпакет і можливість розвитку.",
+          "url": "/blog/asistent-stomatologa-medsestra"
+        }
+      ]
+    }
+  ],
+  "prices": [],
+  "faq": [],
+  "videos": [],
+  "notes": "H1 typo in source: \"Вікриті\" (should be \"Відкриті\"; meta title says \"Відкриті вакансії\"); kept verbatim. Only one vacancy card. Page has a vacancy-apply form (name, phone, CV link) not extracted. CTA link text \"Детальніше\"."
+}

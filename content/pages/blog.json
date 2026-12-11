@@ -1,0 +1,167 @@
+{
+  "key": "blog",
+  "orig_path": "/blog",
+  "meta_title": "Блог стоматологічної клініки Symmetrica — поради лікарів",
+  "meta_description": "Відвідайте блог клініки Symmetrica! Тут ви знайдете цікаві новини, корисні статті та поради для підтримки здоров'я вашої усмішки.",
+  "h1": "Блог",
+  "hero_sub": null,
+  "hero_points": [],
+  "hero_image": null,
+  "summary": null,
+  "sections": [
+    {
+      "type": "cards",
+      "heading": "Статті",
+      "items": [
+        {
+          "title": "Сон і зуби: як стоматолог помічає бруксизм і апное",
+          "text": "Ранкова втома, стертість емалі, хропіння: стоматолог Symmetrica за протоколом Health Code розпізнає ознаки бруксизму та апное сну й підбирає BioSleeper.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a9a8f32f69e7fb331fc09e2_son-i-zuby-bruksyzm-apnoe.jpg",
+          "alt": "Ранкова втома, стертість емалі, хропіння: стоматолог Symmetrica за протоколом Health Code розпізнає ознаки бруксизму та апное сну й підбирає BioSleeper.",
+          "url": "/blog/son-i-zubi-shcho-bachit-stomatolog-ranishe-za-somnologa"
+        },
+        {
+          "title": "Видалення зубів мудрості: коли потрібно та як проходить процедура",
+          "text": "Зуби мудрості викликають біль чи зміщення зубів? Дізнайтесь, коли необхідне видалення «вісімок», як проходить процедура та чому важлива повна цифрова діагностика.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a26873517a2bfa17b3ace1e_dlia-choho-vydaliaty-zuby-mudrosti.jpg",
+          "alt": "Зуби мудрості викликають біль чи зміщення зубів? Дізнайтесь, коли необхідне видалення «вісімок», як проходить процедура та чому важлива повна цифрова діагностика.",
+          "url": "/blog/navishcho-vidalyati-zubi-mudrosti"
+        },
+        {
+          "title": "Пульпіт зуба: симптоми, причини та сучасне лікування",
+          "text": "Що таке пульпіт зуба та як його розпізнати? Дізнайтесь про основні симптоми, причини виникнення та ефективні методи лікування для збереження здоров’я зубів.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a1eafa2af6e4be91e4b495a_pulpit-zuba.jpg",
+          "alt": "Що таке пульпіт зуба та як його розпізнати? Дізнайтесь про основні симптоми, причини виникнення та ефективні методи лікування для збереження здоров’я зубів.",
+          "url": "/blog/pulpit-zuba-shcho-ce-take-simptomi-ta-likuvannya"
+        },
+        {
+          "title": "Що таке елайнери та як вони вирівнюють зуби?",
+          "text": "Що таке елайнери та як вони вирівнюють зуби? Дізнайтесь, кому підходить цей метод ортодонтичного лікування, які має переваги та особливості носіння.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6a1eada27abd9ffc0906bc19_elayneri-sho-take.jpg",
+          "alt": "Що таке елайнери та як вони вирівнюють зуби? Дізнайтесь, кому підходить цей метод ортодонтичного лікування, які має переваги та особливості носіння.",
+          "url": "/blog/elayneri-dlya-virivnyuvannya-zubiv-shcho-ce-take-yak-pracyuyut-ta-komu-pidhodyat"
+        },
+        {
+          "title": "Стоматологія сну: як внутрішньоротові апарати (MAD) рятують ваш відпочинок та здоров’я",
+          "text": "Дізнайтесь, як внутрішньоротові апарати MAD допомагають при хропінні та апное сну. Переваги, принцип дії та особливості підбору конструкцій.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/69fc70937986d257e24d9847_Mandibular%20Advancement%20Devices.jpg",
+          "alt": "Дізнайтесь, як внутрішньоротові апарати MAD допомагають при хропінні та апное сну. Переваги, принцип дії та особливості підбору конструкцій.",
+          "url": "/blog/stomatologiya-snu-yak-vnutrishnorotovi-aparati-mad-ryatuyut-vash-vidpochinok-ta-zdorovya"
+        },
+        {
+          "title": "Пародонтит: причини, симптоми та сучасні методи лікування",
+          "text": "Що таке пародонтит, основні причини та симптоми захворювання ясен, а також сучасні методи лікування для збереження здоров’я зубів.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6968ccb4f4ad312c130f7f2d_parodontit-prichini-simptomi.jpg",
+          "alt": "Що таке пародонтит, основні причини та симптоми захворювання ясен, а також сучасні методи лікування для збереження здоров’я зубів.",
+          "url": "/blog/parodontit-prichini-simptomi-ta-suchasni-metodi-likuvannya"
+        },
+        {
+          "title": "Брекети чи елайнери? Що краще для вирівнювання зубів",
+          "text": "Що обрати — брекети чи елайнери? Порівнюємо ефективність, комфорт, вартість і естетику, щоб допомогти вам прийняти правильне рішення.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/68d29f20e8e5c6c609cbdcae_breketi-chi-elayneri.jpg",
+          "alt": "Що обрати — брекети чи елайнери? Порівнюємо ефективність, комфорт, вартість і естетику, щоб допомогти вам прийняти правильне рішення.",
+          "url": "/blog/shcho-krashche-breketi-chi-elayneri"
+        },
+        {
+          "title": "Реабілітація після імплантації зубів: правила і рекомендації",
+          "text": "Що робити після встановлення імплантів? Основні етапи реабілітації, поради щодо догляду та харчування для швидкого відновлення.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/684a9340a16008e5956ec3b5_reabilitaciya-pislya-implantaciyi-zubiv.jpg",
+          "alt": "Що робити після встановлення імплантів? Основні етапи реабілітації, поради щодо догляду та харчування для швидкого відновлення.",
+          "url": "/blog/reabilitaciya-pislya-implantaciyi-zubiv-pravila-i-rekomendaciyi"
+        },
+        {
+          "title": "Нагорода від Міжнародного громадського об’єднання «Асамблея ділових кіл»",
+          "text": "Лідери ринку стоматологічних послуг",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67af3e660d1c23c8ddc6abf0_Frame%20295.png",
+          "alt": "Лідери ринку стоматологічних послуг",
+          "url": "/blog/nagoroda-vid-mizhnarodnogo-gromadskogo-obiednannya-asambleya-dilovih-kil"
+        },
+        {
+          "title": "Вініри зі склокераміки: особливості встановлення та переваги",
+          "text": "Дізнайтеся про вініри зі склокераміки: особливості встановлення, переваги, довговічність і естетичний ефект для ідеальної усмішки.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/67ab2f6476acef85ceb2c48f_viniri-zi-sklokeramiki-osoblivosti-vstanovlennya-foto-1.jpg",
+          "alt": "Дізнайтеся про вініри зі склокераміки: особливості встановлення, переваги, довговічність і естетичний ефект для ідеальної усмішки.",
+          "url": "/blog/viniri-zi-sklokeramiki-osoblivosti-vstanovlennya-ta-perevagi"
+        },
+        {
+          "title": "Jet Check-Up від Центру стоматологічної реабілітації Symmetrica",
+          "text": "Jet Check-Up у Symmetrica у Львові: професійна гігієна зубів, панорамний знімок та огляд провідного спеціаліста з планом лікування в одному пакеті.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/677fb8b57cd8cbc789666e62_photo_2024-12-09_10-44-54.jpg",
+          "alt": "Jet Check-Up у Symmetrica у Львові: професійна гігієна зубів, панорамний знімок та огляд провідного спеціаліста з планом лікування в одному пакеті.",
+          "url": "/blog/jet-check-up"
+        },
+        {
+          "title": "Посмішка у високій тональності: чи відбілювати зуби?",
+          "text": "Чому сучасна людина вдається до відбілювання зубів? Які існують методи і чи є вони справді безпечними? Що кажуть стоматологи і які ризики приховує ця процедура?",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749eecc67d71376191e649a_blog-3.jpg",
+          "alt": "Чому сучасна людина вдається до відбілювання зубів? Які існують методи і чи є вони справді безпечними? Що кажуть стоматологи і які ризики приховує ця процедура?",
+          "url": "/blog/posmishka-u-visokiy-tonalnosti-chi-vidbilyuvati-zubi"
+        },
+        {
+          "title": "Податок на зуби: для чого нам професійна гігієна?",
+          "text": "Андрій Іванців та лікар-гігієніст Аліна Сняк говорять про бактеріальне навантаження в ротовій порожнині, професійну гігієну зубів і правильний домашній догляд.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749ee9ec74b3f0e4252147e_blog-2.jpg",
+          "alt": "Андрій Іванців та лікар-гігієніст Аліна Сняк говорять про бактеріальне навантаження в ротовій порожнині, професійну гігієну зубів і правильний домашній догляд.",
+          "url": "/blog/podatok-na-zubi-dlya-chogo-nam-profesiyna-gigiiena"
+        },
+        {
+          "title": "Чи лікувати зуби уві сні? Які методики знечулення для дорослих та дітей?",
+          "text": "Андрій Іванців та анестезіолог Олександр Біган розповідають про методи знечулення у стоматології: коли доречні седація чи наркоз для дорослих і дітей.",
+          "tag": null,
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6749ee5d67b6666544d094c0_blog-1.jpg",
+          "alt": "Андрій Іванців та анестезіолог Олександр Біган розповідають про методи знечулення у стоматології: коли доречні седація чи наркоз для дорослих і дітей.",
+          "url": "/blog/chi-likuvati-zubi-uvi-sni-yaki-metodiki-znechulennya-dlya-doroslih-ta-ditey"
+        },
+        {
+          "title": "Як зберегти зуби здоровими після 50 років – поради стоматолога",
+          "text": "Про те, що робити, щоб зберегти зуби здоровими розповідає лікар і керівник стоматологічного центру «Symmetrica»",
+          "tag": "Порада",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1b6f945f676ed5cf5826a_blog-4.webp",
+          "alt": "Про те, що робити, щоб зберегти зуби здоровими розповідає лікар і керівник стоматологічного центру «Symmetrica»",
+          "url": "/blog/yak-zberegti-zubi-zdorovimi-pislya-50-rokiv---poradi-stomatologa"
+        },
+        {
+          "title": "Symmetrica: комплексна стоматологічна турбота",
+          "text": "SYMMETRICA – центр естетичної стоматології, що сповідує філософію комплексного підходу до будь-якої стоматологічної проблеми.",
+          "tag": "Про компанію",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1b6d83636d8d4033ff662_blog-3.webp",
+          "alt": "SYMMETRICA – центр естетичної стоматології, що сповідує філософію комплексного підходу до будь-якої стоматологічної проблеми.",
+          "url": "/blog/symmetrica-kompleksna-stomatologichna-turbota"
+        },
+        {
+          "title": "Вініри: особливості встановлення та протипоказання",
+          "text": "Показання та протипоказання до встановлення вінірів. Основні поради при виборі та встановленні. Стоматологічна клінка Symmetrica",
+          "tag": "Ортодонтія",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/6787d0683b96d13b975021e6_viniry1-860x485.jpg",
+          "alt": "Показання та протипоказання до встановлення вінірів. Основні поради при виборі та встановленні. Стоматологічна клінка Symmetrica",
+          "url": "/blog/viniri-osoblivosti-vstanovlennya-ta-protipokazannya"
+        },
+        {
+          "title": "Одноетапна імплантація зубів, етапи та переваги",
+          "text": "Дізнайтесь усе про види, показання, протипоказання та переваги одноетапної імплантації зубів у блозі клініки Symmetrica. Читайте більше!",
+          "tag": "Імплантація",
+          "image": "https://cdn.prod.website-files.com/65b82f4efc1dcbcde2d4e2c5/65e1ae39c1d2e9245df23518_blog-1.webp",
+          "alt": "Дізнайтесь усе про види, показання, протипоказання та переваги одноетапної імплантації зубів у блозі клініки Symmetrica. Читайте більше!",
+          "url": "/blog/odnoetapna-implantaciya-zubiv-etapi-ta-perevagi"
+        }
+      ]
+    }
+  ],
+  "prices": [],
+  "faq": [],
+  "videos": [],
+  "notes": "18 articles listed (no pagination). Card title can differ from the article H1. \"tag\" is the category label where present (Порада, Про компанію, Ортодонтія, Імплантація); most are empty. Card text is the article excerpt."
+}
