@@ -77,7 +77,7 @@ error_page 404 /404.html;
 
 **Netlify / Cloudflare Pages / Vercel** розуміють `шлях.html` без налаштувань. Build command: `node build/build.mjs`, publish directory: `dist`.
 
-**GitHub Pages (прев'ю):** workflow `.github/workflows/pages.yml` збирає сайт з префіксом `/<назва-репозиторію>/` після пушу в `main`. Увімкніть *Settings → Pages → Source: GitHub Actions*.
+**GitHub Pages (прев'ю):** workflow `.github/workflows/static.yml` збирає сайт з префіксом `/<назва-репозиторію>/` після пушу в `main`. Увімкніть *Settings → Pages → Source: GitHub Actions*.
 
 Змінні збірки: `BASE` — префікс шляху (за замовчуванням `/`), `GH_PAGES=1` — додати `.nojekyll`.
 
